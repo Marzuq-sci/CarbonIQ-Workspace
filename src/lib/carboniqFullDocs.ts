@@ -15,7 +15,7 @@ export const DOC_CHAPTERS: DocChapter[] = [
     body: [
       "1. Why Satellite Maps & Street View Fail Stranded Travelers at Night:",
       "   - Standard navigation apps optimize for shortest daytime geometry from satellites. They routinely route pedestrians beside unlit railway tracks, industrial reserves, or isolated alleys where armed or threatening groups may loiter after dark.",
-      "   - Street View captures daytime snapshots with blurred faces/plates—it never reflects live night lighting, foot traffic, or personal safety.",
+      "   - Street View captures daytime snapshots with blurred faces/plates-it never reflects live night lighting, foot traffic, or personal safety.",
       "   - CarbonIQ v5 enforces the 'Reject Satellite Shortcuts' rule: step off tracks/alleys onto a lit main road, 24h fuel station, police station, or hotel lobby before ordering transport.",
       "",
       "2. Cross-Time-Zone SOS Beacon (100% Client-Side):",
@@ -52,14 +52,14 @@ export const DOC_CHAPTERS: DocChapter[] = [
     body: [
       "Hardened physical currency acts as a zero-cyber-surface fallback rail during digital banking containment windows.",
       "",
-      "- LEVEL 1 PUBLIC (Blue — Look, Feel, Tilt):",
+      "- LEVEL 1 PUBLIC (Blue - Look, Feel, Tilt):",
       "  Ghana Cedi (Heritage Series): Raised intaglio engraving, tactile accessibility bars, optically variable tilt patch, tropical-durability substrate, bi-metallic GHc2/GHc1 coins.",
-      "  UK Pound Sterling: Flexible polymer substrate, large transparent window with metallic foil, color-shifting hologram, raised tactile dots, 12-sided bi-metallic £1 coin.",
+      "  UK Pound Sterling: Flexible polymer substrate, large transparent window with metallic foil, color-shifting hologram, raised tactile dots, 12-sided bi-metallic GBP 1 coin.",
       "",
-      "- LEVEL 2 RETAIL / ATM (Amber — Simple Tools):",
+      "- LEVEL 2 RETAIL / ATM (Amber - Simple Tools):",
       "  UV-fluorescent security threads/numerals over a non-fluorescent base, crisp microprinting, magnetic/optical ATM ink validation, and official BoG Cedi app checks.",
       "",
-      "- LEVEL 3 CENTRAL BANK FORENSICS (Purple — Covert):",
+      "- LEVEL 3 CENTRAL BANK FORENSICS (Purple - Covert):",
       "  Proprietary spectral/chemical taggants verified exclusively on BoG / BoE high-speed sorters (GHc1 note held back temporarily for extra security upgrades).",
       "",
       "- TRANSITION FRAUD ALERT (Crimson):",
@@ -72,11 +72,11 @@ export const DOC_CHAPTERS: DocChapter[] = [
     title: "Three-Tier Asymmetric System Architecture",
     subtitle: "O(1) offline edge -> O(N) clearing & anti-fraud -> NP-hard cloud optimization",
     body: [
-      "- TIER 1 — Traveler, Household & Informal Edge | Compute: O(1)",
+      "- TIER 1 - Traveler, Household & Informal Edge | Compute: O(1)",
       "  Offline-first SOS & checklists, deterministic event_uuid queuing, NFC/QR transit validators, USSD shortcodes, and humidity-calibrated ESP32 PM2.5 + RH/T nodes.",
-      "- TIER 2 — Hub & Clearing Middleware | Compute: O(N)",
+      "- TIER 2 - Hub & Clearing Middleware | Compute: O(N)",
       "  Terminal batch-sync, two-stage gate + weighbridge verification, and regulated PSP/MoMo settlement.",
-      "- TIER 3 — Enterprise & Municipal Core | Compute: NP-Hard",
+      "- TIER 3 - Enterprise & Municipal Core | Compute: NP-Hard",
       "  ST-GNN idling prediction and QUBO/Ising solvers for green fleet routing and Virtual Power Plant (VPP) peak shaving.",
     ].join("\n"),
   },
@@ -86,12 +86,12 @@ export const DOC_CHAPTERS: DocChapter[] = [
     title: "Mathematical Foundations & Validated Benchmarks",
     subtitle: "Equation (1) MRV credit minting, two-stage AND gate, and canonical QUBO",
     body: [
-      "1. Equation (1) — Orthogonal Three-Channel MRV Credit Minting (kg CO2e avoided):",
+      "1. Equation (1) - Orthogonal Three-Channel MRV Credit Minting (kg CO2e avoided):",
       "   Delta_CC_u = eta_transit * SUM_{r in R_u} ( e_car - e_veh,r / N_pax,r ) * d_r",
       "              + gamma_waste * ( I_USSD * I_BSF ) * m_org",
       "              + kappa_grid(t) * SUM_{a in A_u} ( P_{a,base} - P_{a,actual}(t) )",
       "",
-      "2. Equation (4) — Canonical QUBO Objective (Tier 3 Core):",
+      "2. Equation (4) - Canonical QUBO Objective (Tier 3 Core):",
       "   min_{z in {0,1}^N} J(z) = z^T Q z + C = SUM_p Q_pp z_p + SUM_{p < q} Q_pq z_p z_q + C",
       "",
       "3. GAMA-Calibrated Benchmarks:",
@@ -127,8 +127,8 @@ export const DOC_CHAPTERS: DocChapter[] = [
     title: "Two-Track Institutional Strategy: UG Legon & EU CBAM",
     subtitle: "Strict domain firewall between local Ghana civic pilots and European border records",
     body: [
-      "Track 1 — UG Legon Packaging & Calibrated Ambient Air Pilot: downstream dining packaging audits + two humidity-corrected ESP32 nodes co-located 48-72h against reference monitors (strictly PII-free, not EU CBAM goods).",
-      "Track 2 — EU CBAM & Digital Product Passport: two-stage Gate + Hub weighbridge chain-of-custody records strictly for CBAM-covered secondary metals (iron, steel, aluminium) supporting accredited verifiers.",
+      "Track 1 - UG Legon Packaging & Calibrated Ambient Air Pilot: downstream dining packaging audits + two humidity-corrected ESP32 nodes co-located 48-72h against reference monitors (strictly PII-free, not EU CBAM goods).",
+      "Track 2 - EU CBAM & Digital Product Passport: two-stage Gate + Hub weighbridge chain-of-custody records strictly for CBAM-covered secondary metals (iron, steel, aluminium) supporting accredited verifiers.",
     ].join("\n"),
   },
   {
@@ -147,7 +147,7 @@ export const DOC_CHAPTERS: DocChapter[] = [
 ];
 
 export const FULL_DOCUMENTATION_MD: string = [
-  "# CarbonIQ v5 — Complete System, Stranded-Traveler SOS, Currency Anatomy, Math & Security Manual",
+  "# CarbonIQ v5 - Complete System, Stranded-Traveler SOS, Currency Anatomy, Math & Security Manual",
   "",
   "> **Author:** CarbonIQ Institutional Treasury · University of Ghana, Legon, Accra",
   "> **Scope:** Offline-First Urban Mobility, Stranded-Traveler SOS, Global Corridor Playbook, Dual-PQC MRV & Tier-3 QUBO",

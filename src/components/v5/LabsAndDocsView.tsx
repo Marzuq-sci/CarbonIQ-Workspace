@@ -165,7 +165,7 @@ export default function LabsAndDocsView({
               <div className={`text-[11px] font-bold uppercase ${muted}`}>Expected Value</div>
               <div className="mt-1 text-xl font-black">{fmtUsd(evMetrics.ev)}</div>
               <div className="mt-0.5 text-[11px] font-bold text-[#FFCC00]">
-                {evMetrics.ev < 0 ? "REJECT — NEGATIVE EV" : "POSITIVE EV"}
+                {evMetrics.ev < 0 ? "REJECT - NEGATIVE EV" : "POSITIVE EV"}
               </div>
             </div>
             <div className={`rounded-2xl border p-4 ${inner}`}>

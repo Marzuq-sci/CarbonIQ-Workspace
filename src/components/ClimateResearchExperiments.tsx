@@ -450,14 +450,14 @@ export default function ClimateResearchExperiments() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <span className="ciq-eu-pill">
-              ★ Researcher Lab · Side-by-Side A/B Hypothesis Testing + Python Export
+              â˜… Researcher Lab · Side-by-Side A/B Hypothesis Testing + Python Export
             </span>
             <h2 className="mt-2 text-xl font-bold tracking-tight text-white">
               Climate Regime A/B Experiment Workbench
             </h2>
             <p className="mt-1 max-w-2xl text-xs leading-relaxed text-[#DCE7FA]">
               Test Control (Condition A) vs. Intervention (Condition B) under Climate.us ENSO,
-              humidity, and CBAM policy regimes—with Welch&apos;s t-test, Cohen&apos;s d, and a
+              humidity, and CBAM policy regimes-with Welch&apos;s t-test, Cohen&apos;s d, and a
               bit-for-bit reproducible standalone Python script (.py).
             </p>
           </div>
@@ -467,7 +467,7 @@ export default function ClimateResearchExperiments() {
             rel="noopener noreferrer"
             className="ciq-btn-outline"
           >
-            <span>Climate.us Dashboard ↗</span>
+            <span>Climate.us Dashboard â†—</span>
           </a>
         </div>
       </div>
@@ -718,7 +718,7 @@ export default function ClimateResearchExperiments() {
               <span>Download Standalone Python Script (.py)</span>
             </button>
             <button type="button" className="ciq-btn-outline" onClick={copyPython}>
-              <span>{copiedPy ? "Copied Python Script ✓" : "Copy Python Script"}</span>
+              <span>{copiedPy ? "Copied Python Script âœ“" : "Copy Python Script"}</span>
             </button>
             <button type="button" className="ciq-btn-outline" onClick={downloadCsv}>
               <span>Export Full A/B Trial Log (.csv)</span>

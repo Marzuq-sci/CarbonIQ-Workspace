@@ -209,7 +209,7 @@ export default function StreetCoverView({
         </div>
       </div>
 
-      {/* ISO AMBER CAUTION CARD (NEVER RED) — BOG / CSA CONTAINMENT */}
+      {/* ISO AMBER CAUTION CARD (NEVER RED) - BOG / CSA CONTAINMENT */}
       <div
         className={`ciq-animate-delay-1 rounded-3xl border border-amber-500/45 p-5 space-y-3 ${
           nightMode ? "bg-[#141108]" : "bg-amber-50/80"

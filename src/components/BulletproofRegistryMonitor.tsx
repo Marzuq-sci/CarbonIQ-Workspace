@@ -75,7 +75,7 @@ export default function BulletproofRegistryMonitor() {
     out.push({
       id: "shield",
       name: "Boundary Sanitizer & Numerical Shield",
-      principle: "Heisenberg Cut / Dynamic-Range Guard (Part II–III)",
+      principle: "Heisenberg Cut / Dynamic-Range Guard (Part IIâ€“III)",
       passed: shieldOk,
       detail: shieldOk
         ? "Blocked NaN, Infinity & corrupted JSON cleanly without throwing."
@@ -161,14 +161,14 @@ export default function BulletproofRegistryMonitor() {
         <div className="ciq-header-row" style={{ alignItems: "center" }}>
           <div>
             <div className="ciq-pills-row">
-              <span className="ciq-pill-gold">★ Bulletproof Runtime &amp; Registry Resilience</span>
+              <span className="ciq-pill-gold">â˜… Bulletproof Runtime &amp; Registry Resilience</span>
               <span className="ciq-pill-glass">
                 {online ? "Online · Sync Ready" : "Offline · Airplane Mode Active"}
               </span>
             </div>
             <h2 className="ciq-title">Self-Healing Registry &amp; On-Device Integrity Monitor</h2>
             <p className="ciq-subtitle">
-              Applies fault confinement, boundary sanitization, idempotent deduplication, and offline PWA caching—derived from the CarbonIQ Combinatorial Complexity &amp; Discrete Registry preprints.
+              Applies fault confinement, boundary sanitization, idempotent deduplication, and offline PWA caching-derived from the CarbonIQ Combinatorial Complexity &amp; Discrete Registry preprints.
             </p>
           </div>
           <button
@@ -177,7 +177,7 @@ export default function BulletproofRegistryMonitor() {
             disabled={running}
             className="ciq-btn-gold"
           >
-            {running ? "Running Diagnostics..." : "★ Run 5-Point Self-Test"}
+            {running ? "Running Diagnostics..." : "â˜… Run 5-Point Self-Test"}
           </button>
         </div>
       </div>
@@ -245,19 +245,19 @@ export default function BulletproofRegistryMonitor() {
             </div>
             <ul className="ciq-list">
               <li>
-                <span className="ciq-chip-star" aria-hidden="true">★</span>
+                <span className="ciq-chip-star" aria-hidden="true">â˜…</span>
                 <span>
                   <strong>Hybrid Extraction Paradigm (Part I &amp; II):</strong> Edge devices execute fast classical registration while NP-hard routing and microgrid scheduling remain strictly in Tier 3 cloud compute.
                 </span>
               </li>
               <li>
-                <span className="ciq-chip-star" aria-hidden="true">★</span>
+                <span className="ciq-chip-star" aria-hidden="true">â˜…</span>
                 <span>
                   <strong>Engineered Heisenberg Cut &amp; Range Guard (Part II &amp; III):</strong> All untrusted inputs pass a deterministic finite-number and JSON boundary shield before mutating state.
                 </span>
               </li>
               <li>
-                <span className="ciq-chip-star" aria-hidden="true">★</span>
+                <span className="ciq-chip-star" aria-hidden="true">â˜…</span>
                 <span>
                   <strong>Hausdorff Registry &amp; Defect Confinement (Simplicial Registry):</strong> Unique event_uuid deduplication and per-panel Error Boundaries prevent isolated faults from propagating across the shell.
                 </span>

@@ -22,7 +22,7 @@ const GHANA_RAIL: RailCorridor[] = [
   {
     name: "Legacy Accra Narrow-Gauge Urban Tracks",
     state: "DORMANT",
-    badge: "Dormant / Unlit — Do Not Route at Night",
+    badge: "Dormant / Unlit - Do Not Route at Night",
     detail:
       "Runs meters from prime corporate streets (Airport Residential / Noi Fetreke St) yet turns into dirt-filled sleepers, compounds, parked trucks, corridor waste, and unlit crossings after dark.",
   },

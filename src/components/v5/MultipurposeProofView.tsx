@@ -71,7 +71,7 @@ const RESEARCH_REFS = [
   },
   {
     topic: "Ising Hamiltonians & Higher-Order Tensors",
-    citation: "The Implicit Resolution of Combinatorial Complexity (Parts I-III, Mar 2026) — Zenodo / Lean-verified modules",
+    citation: "The Implicit Resolution of Combinatorial Complexity (Parts I-III, Mar 2026) - Zenodo / Lean-verified modules",
     whenUsed: "Derives exact analytical phase transition (lambda_1,crit = 8.793) and hybrid extraction limits.",
   },
   {
@@ -199,7 +199,7 @@ export default function MultipurposeProofView({
           <div className={`rounded-2xl border p-4 space-y-2.5 ${card}`}>
             <div className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-400">
               <WarningTriangleIcon size={14} className="h-3.5 w-3.5 text-amber-400" />
-              <span>Selective Research Citations (Lean-Verified &amp; Zenodo — Used Strictly Where Necessary)</span>
+              <span>Selective Research Citations (Lean-Verified &amp; Zenodo - Used Strictly Where Necessary)</span>
             </div>
             <div className="grid gap-2 sm:grid-cols-2">
               {RESEARCH_REFS.map((ref) => (

@@ -54,7 +54,7 @@ const RESEARCH_RESOURCES: ResearchResource[] = [
     id: "zenodo-archive",
     name: "Zenodo Author Preprint Record",
     tagline:
-      "Publicly minted DOI archive (10.5281/zenodo.24608640) for independent mathematical physics and spectral analysis manuscripts—kept strictly separate from operational CBAM compliance.",
+      "Publicly minted DOI archive (10.5281/zenodo.24608640) for independent mathematical physics and spectral analysis manuscripts-kept strictly separate from operational CBAM compliance.",
     category: "carboniq",
     badge: "CarbonIQ Open Science",
     stackMeta: "Zenodo · DOI 10.5281/zenodo.24608640",
@@ -80,7 +80,7 @@ const RESEARCH_RESOURCES: ResearchResource[] = [
     id: "numpyro",
     name: "NumPyro (JAX)",
     tagline:
-      "Lightweight probabilistic programming library powered by JAX for automatic differentiation and JIT compilation to CPU, GPU, and TPU—built for high-throughput parallel MCMC chains.",
+      "Lightweight probabilistic programming library powered by JAX for automatic differentiation and JIT compilation to CPU, GPU, and TPU-built for high-throughput parallel MCMC chains.",
     category: "montecarlo",
     badge: "Monte Carlo & MCMC",
     stackMeta: "Python / JAX · GPU & TPU MCMC",
@@ -197,7 +197,7 @@ const RESEARCH_RESOURCES: ResearchResource[] = [
     id: "eu-cbam-law",
     name: "EU CBAM Regulation (2023/956)",
     tagline:
-      "Official EUR-Lex legal text establishing the European Union Carbon Border Adjustment Mechanism—governing embedded-emissions reporting and verifier boundaries for iron, steel, and aluminium.",
+      "Official EUR-Lex legal text establishing the European Union Carbon Border Adjustment Mechanism-governing embedded-emissions reporting and verifier boundaries for iron, steel, and aluminium.",
     category: "policy",
     badge: "Primary Legal Text",
     stackMeta: "EUR-Lex · OJ L 130 (2023)",
@@ -271,7 +271,7 @@ export default function ResearchEcosystemHub() {
           </h2>
           <p className="ciq-eco-subtitle">
             Dedicated exclusively to climate modelers, physicists, and operations
-            researchers—kept cleanly separate from the civic EcoCycle directory on
+            researchers-kept cleanly separate from the civic EcoCycle directory on
             Home. Launch our reproducible <strong>GitHub Benchmarks</strong> or{" "}
             <strong>Google Colab T4 Notebook</strong>, or bridge exported datasets
             and circuits into <strong>PyMC</strong>, <strong>NumPyro</strong>,{" "}
@@ -289,7 +289,7 @@ export default function ResearchEcosystemHub() {
             className="ciq-res-cta-primary"
           >
             <span>Open Colab GPU Notebook</span>
-            <span aria-hidden="true">↗</span>
+            <span aria-hidden="true">â†—</span>
           </a>
           <div className="ciq-eco-quick-links">
             <a
@@ -298,14 +298,14 @@ export default function ResearchEcosystemHub() {
               rel="noopener noreferrer"
               className="ciq-eco-cta-secondary"
             >
-              Benchmarks Repo ↗
+              Benchmarks Repo â†—
             </a>
             <a
               href="#view=home"
               className="ciq-eco-cta-secondary"
               title="Switch to the Civic & EcoCycle Ecosystem on Home"
             >
-              Civic / EcoCycle Hub →
+              Civic / EcoCycle Hub â†’
             </a>
           </div>
         </div>
@@ -392,7 +392,7 @@ export default function ResearchEcosystemHub() {
                   rel="noopener noreferrer"
                   className="ciq-eco-link-btn"
                 >
-                  {item.ctaLabel} ↗
+                  {item.ctaLabel} â†—
                 </a>
               </div>
             </article>

@@ -250,14 +250,14 @@ export default function ExecutiveImpactBrief() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <span className="ciq-eu-pill">
-              ★ Decision &amp; Pitch Booster · Offline Executive Brief Generator
+              â˜… Decision &amp; Pitch Booster · Offline Executive Brief Generator
             </span>
             <h2 className="mt-2 text-xl font-bold tracking-tight text-white">
               Executive ROI, Fuel Savings &amp; CBAM Exposure Calculator
             </h2>
             <p className="mt-1 max-w-2xl text-xs leading-relaxed text-[#DCE7FA]">
               Translate CarbonIQ routing and two-stage weighbridge provenance into concrete boardroom
-              numbers across Schengen, EU, UK, and Ghana—and export a ready-to-share brief in one
+              numbers across Schengen, EU, UK, and Ghana-and export a ready-to-share brief in one
               click.
             </p>
           </div>
@@ -420,7 +420,7 @@ export default function ExecutiveImpactBrief() {
 
         <div className="mt-4 flex flex-wrap gap-2.5">
           <button type="button" className="ciq-btn-primary" onClick={handleCopyBrief}>
-            <span>{copied ? "Copied Executive Brief (Markdown) ✓" : "Copy Executive Brief (Markdown)"}</span>
+            <span>{copied ? "Copied Executive Brief (Markdown) âœ“" : "Copy Executive Brief (Markdown)"}</span>
           </button>
           <button type="button" className="ciq-btn-outline" onClick={handleDownloadJson}>
             <span>Download Brief Data (.json)</span>

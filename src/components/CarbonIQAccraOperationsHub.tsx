@@ -558,7 +558,7 @@ export default function CarbonIQAccraOperationsHub({
                     rel="noopener noreferrer"
                     className="ciq-grand-btn ciq-gbtn-green"
                   >
-                    Scan &amp; Sort in EcoCycle â†—
+                    Scan &amp; Sort in EcoCycle Ã¢â€ -
                   </a>
                   <button type="button" onClick={() => goTab("mission")} className="ciq-grand-btn">
                     UN SDGs Impact

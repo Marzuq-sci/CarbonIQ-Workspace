@@ -22,7 +22,7 @@ const THEMES: { id: ThemeKey; label: string }[] = [
 const PITCH_SLIDES = [
   {
     kicker: "01 · SOVEREIGN URBAN TELEMETRY",
-    title: "CarbonIQ — Global Carbon Economy & Telemetry OS",
+    title: "CarbonIQ - Global Carbon Economy & Telemetry OS",
     body: "Non-custodial MRV, multi-language planetary satellite telemetry, and microgrid optimization with offline-first edge continuity.",
     metrics: [
       { label: "Routing Optimization", value: "QUBO + ST-GNN" },

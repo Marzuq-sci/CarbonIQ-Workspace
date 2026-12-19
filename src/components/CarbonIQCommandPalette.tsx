@@ -90,7 +90,7 @@ export default function CarbonIQCommandPalette() {
       { id: "v-csv", group: "Views", label: "CSV Audit Studio", hint: "Upload .csv -> 500-draw MC -> Export", shortcut: "3", keywords: "csv upload studio pay results report", run: () => nav("csv") },
       { id: "v-lab", group: "Views", label: t.tabLab, hint: "GWP20/100 forcing, RH calibration, QUBO", shortcut: "4", keywords: "climate lab science qubo forcing slcp methane", run: () => nav("lab") },
       { id: "v-wx", group: "Views", label: t.tabWeather, hint: "ECMWF IFS, AIFS AI, GFS & ICON", shortcut: "5", keywords: "weather satellite ecmwf aifs gfs icon", run: () => nav("weather") },
-      { id: "v-cbam", group: "Views", label: t.tabCorridors, hint: "EU 2026 50t & UK 2027 £50k pre-audit", shortcut: "6", keywords: "cbam corridors eu uk steel aluminium weighbridge", run: () => nav("corridors") },
+      { id: "v-cbam", group: "Views", label: t.tabCorridors, hint: "EU 2026 50t & UK 2027 GBP 50k pre-audit", shortcut: "6", keywords: "cbam corridors eu uk steel aluminium weighbridge", run: () => nav("corridors") },
       { id: "v-sdg", group: "Views", label: t.tabMission, hint: "UN SDGs 13, 11, 7, 12, 3, 17", shortcut: "7", keywords: "mission sdg policy ndc gst2", run: () => nav("mission") },
     ];
 

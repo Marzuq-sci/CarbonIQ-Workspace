@@ -37,7 +37,7 @@ const APP_FEATURES = [
       "Tracks 7 post-EPS packaging classes, meal-price shifts, and thermal leakage alongside humidity-corrected ambient PM2.5 baselines.",
     highlights: [
       "Downstream zone audits remove vendor self-reporting bias",
-      "48–72h co-location calibration removes coastal humidity drift",
+      "48â€“72h co-location calibration removes coastal humidity drift",
       "Strictly separated from EU CBAM metal streams",
     ],
   },
@@ -104,7 +104,7 @@ const REGULATORY_ALIGNMENTS = [
     alignment:
       "Protects payout payloads against Harvest-Now-Decrypt-Later attacks using ML-KEM-768 + RSA-2048 OAEP + AES-256-GCM, SHA-256 CSP script hashes, and zero cleartext HTTP.",
     boundary:
-      "Private decryption keys remain isolated offline in an encrypted scrypt + AES-256-GCM vault—never bundled in client code or Git.",
+      "Private decryption keys remain isolated offline in an encrypted scrypt + AES-256-GCM vault-never bundled in client code or Git.",
   },
 ];
 
@@ -144,7 +144,7 @@ function ModalTabsContent({
         {(
           [
             { key: "FEATURES", label: "App Features (4)" },
-            { key: "REGULATIONS", label: "★ Regulatory Alignment (5)" },
+            { key: "REGULATIONS", label: "â˜… Regulatory Alignment (5)" },
             { key: "SECURITY", label: "Security & Privacy Proofs" },
           ] as const
         ).map((tab) => {
@@ -177,7 +177,7 @@ function ModalTabsContent({
                 <ul className="ciq-list">
                   {feat.highlights.map((item) => (
                     <li key={item}>
-                      <span className="ciq-chip-star" aria-hidden="true">★</span>
+                      <span className="ciq-chip-star" aria-hidden="true">â˜…</span>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -257,7 +257,7 @@ export default function FeaturesComplianceHub() {
           <div className="ciq-header-row" style={{ alignItems: "center" }}>
             <div>
               <div className="ciq-pills-row">
-                <span className="ciq-pill-gold">★ Platform Capabilities &amp; Regulatory Alignment</span>
+                <span className="ciq-pill-gold">â˜… Platform Capabilities &amp; Regulatory Alignment</span>
               </div>
               <h2 className="ciq-title">App Features &amp; Regulatory Compliance Guide</h2>
               <p className="ciq-subtitle">
@@ -269,18 +269,18 @@ export default function FeaturesComplianceHub() {
               onClick={() => openWithTab("REGULATIONS")}
               className="ciq-btn-gold"
             >
-              Inspect Full Guide ↗
+              Inspect Full Guide â†—
             </button>
           </div>
         </div>
 
         <div className="ciq-body" style={{ display: "flex", flexDirection: "column", gap: 14 }}>
           <div className="ciq-chip-row">
-            <span className="ciq-chip"><span className="ciq-chip-star">★</span> EU CBAM 2026</span>
-            <span className="ciq-chip"><span className="ciq-chip-star">★</span> GDPR &amp; DPP</span>
-            <span className="ciq-chip"><span className="ciq-chip-star">★</span> BoG Act 987 Zero-PIN</span>
-            <span className="ciq-chip"><span className="ciq-chip-star">★</span> Ghana EPA EPS &amp; PM2.5</span>
-            <span className="ciq-chip"><span className="ciq-chip-star">★</span> NIST ML-KEM-768</span>
+            <span className="ciq-chip"><span className="ciq-chip-star">â˜…</span> EU CBAM 2026</span>
+            <span className="ciq-chip"><span className="ciq-chip-star">â˜…</span> GDPR &amp; DPP</span>
+            <span className="ciq-chip"><span className="ciq-chip-star">â˜…</span> BoG Act 987 Zero-PIN</span>
+            <span className="ciq-chip"><span className="ciq-chip-star">â˜…</span> Ghana EPA EPS &amp; PM2.5</span>
+            <span className="ciq-chip"><span className="ciq-chip-star">â˜…</span> NIST ML-KEM-768</span>
           </div>
 
           <div className="ciq-tabs" style={{ marginBottom: 0 }}>
@@ -288,7 +288,7 @@ export default function FeaturesComplianceHub() {
               View App Features (4)
             </button>
             <button type="button" className="ciq-tab ciq-tab-active" onClick={() => openWithTab("REGULATIONS")}>
-              ★ View Regulatory Alignment (5)
+              â˜… View Regulatory Alignment (5)
             </button>
             <button type="button" className="ciq-tab" onClick={() => openWithTab("SECURITY")}>
               Security &amp; Privacy Proofs
@@ -311,7 +311,7 @@ export default function FeaturesComplianceHub() {
               <div className="ciq-header-row" style={{ alignItems: "center" }}>
                 <div>
                   <div className="ciq-pills-row" style={{ marginBottom: 6 }}>
-                    <span className="ciq-pill-gold">★ CarbonIQ Compliance Window</span>
+                    <span className="ciq-pill-gold">â˜… CarbonIQ Compliance Window</span>
                   </div>
                   <h2 id="ciq-features-modal-title" className="ciq-title" style={{ fontSize: 17 }}>
                     App Features &amp; Regulatory Alignment
@@ -323,7 +323,7 @@ export default function FeaturesComplianceHub() {
                   className="ciq-btn-gold"
                   aria-label="Close window"
                 >
-                  Close ✕
+                  Close âœ•
                 </button>
               </div>
             </div>

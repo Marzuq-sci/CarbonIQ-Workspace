@@ -103,7 +103,7 @@ const EMERGENCY_DIRECTORY: EmergencyLine[] = [
     id: "gh-dovvsu",
     region: "GHANA",
     category: "SAFETY_CRIME",
-    service: "DOVVSU — Domestic Violence & Victim Support",
+    service: "DOVVSU - Domestic Violence & Victim Support",
     number: "0551000900",
     channel: "CALL",
     availability: "Ghana Police DOVVSU",
@@ -133,7 +133,7 @@ const EMERGENCY_DIRECTORY: EmergencyLine[] = [
     id: "gh-nadmo",
     region: "GHANA",
     category: "UTILITIES_CYBER",
-    service: "NADMO — Floods & Disaster Response",
+    service: "NADMO - Floods & Disaster Response",
     number: "0299350030",
     channel: "CALL",
     availability: "National Disaster Management",
@@ -143,7 +143,7 @@ const EMERGENCY_DIRECTORY: EmergencyLine[] = [
     id: "gh-eoco",
     region: "GHANA",
     category: "SAFETY_CRIME",
-    service: "EOCO — Organised Crime & Trafficking",
+    service: "EOCO - Organised Crime & Trafficking",
     number: "0800911911",
     channel: "CALL",
     availability: "24/7 Hotline",
@@ -153,7 +153,7 @@ const EMERGENCY_DIRECTORY: EmergencyLine[] = [
     id: "gh-nacoc",
     region: "GHANA",
     category: "SAFETY_CRIME",
-    service: "NACOC — Confidential Drug Control Hotline",
+    service: "NACOC - Confidential Drug Control Hotline",
     number: "0800307307",
     channel: "CALL",
     availability: "Toll-Free Confidential",
@@ -257,7 +257,7 @@ const EMERGENCY_DIRECTORY: EmergencyLine[] = [
     id: "uk-111",
     region: "UK",
     category: "URGENT",
-    service: "NHS 111 — Urgent Non-Emergency Medical",
+    service: "NHS 111 - Urgent Non-Emergency Medical",
     number: "111",
     channel: "CALL",
     availability: "24/7 Free",
@@ -297,7 +297,7 @@ const EMERGENCY_DIRECTORY: EmergencyLine[] = [
     id: "uk-shout",
     region: "UK",
     category: "MENTAL_CRISIS",
-    service: "Shout 85258 — Free 24/7 Crisis Text Line",
+    service: "Shout 85258 - Free 24/7 Crisis Text Line",
     number: "85258",
     channel: "SMS",
     availability: "24/7 Free SMS",
@@ -630,7 +630,7 @@ export default function RideSafetyShield() {
               <div className="ciq-header-row" style={{ alignItems: "center" }}>
                 <div>
                   <div className="ciq-pills-row" style={{ marginBottom: 6 }}>
-                    <span className="ciq-pill-gold">★ 1-Tap SOS · Emergency Directory &amp; Contacts</span>
+                    <span className="ciq-pill-gold">â˜… 1-Tap SOS · Emergency Directory &amp; Contacts</span>
                     <span className="ciq-pill-glass">
                       {triggering ? "Capturing GPS..." : "Offline Snapshot Saved"}
                     </span>
@@ -645,7 +645,7 @@ export default function RideSafetyShield() {
                   className="ciq-btn-gold"
                   aria-label="Close SOS safety window"
                 >
-                  Close ✕
+                  Close âœ•
                 </button>
               </div>
             </div>
@@ -672,7 +672,7 @@ export default function RideSafetyShield() {
                   className="ciq-sos-link-btn ciq-sos-call-btn"
                   style={{ flex: "1 1 175px" }}
                 >
-                  Call Emergency ({cleanPhone}) ↗
+                  Call Emergency ({cleanPhone}) â†—
                 </a>
                 <a
                   href={buildSmsHref(primaryContact?.phone)}
@@ -680,8 +680,8 @@ export default function RideSafetyShield() {
                   style={{ flex: "1 1 200px" }}
                 >
                   {primaryContact
-                    ? `GPS SMS -> ${primaryContact.name} ↗`
-                    : "Send GPS Alert SMS ↗"}
+                    ? `GPS SMS -> ${primaryContact.name} â†—`
+                    : "Send GPS Alert SMS â†—"}
                 </a>
                 <button
                   type="button"
@@ -728,10 +728,10 @@ export default function RideSafetyShield() {
                 <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
                   <div>
                     <div className="ciq-kicker" style={{ color: "#003399" }}>
-                      ★ My Personal Emergency Contacts (Private On-Device · Up to 10)
+                      â˜… My Personal Emergency Contacts (Private On-Device · Up to 10)
                     </div>
                     <p className="ciq-note" style={{ marginTop: 3 }}>
-                      Saved locally in your device storage only—never uploaded to a server. Tap Call
+                      Saved locally in your device storage only-never uploaded to a server. Tap Call
                       or GPS SMS for any contact immediately.
                     </p>
                   </div>
@@ -820,14 +820,14 @@ export default function RideSafetyShield() {
                               className="ciq-sos-link-btn ciq-sos-call-btn"
                               style={{ minHeight: 34, padding: "6px 10px", fontSize: 12 }}
                             >
-                              Call ↗
+                              Call â†—
                             </a>
                             <a
                               href={buildSmsHref(c.phone)}
                               className="ciq-sos-link-btn ciq-sos-sms-btn"
                               style={{ minHeight: 34, padding: "6px 10px", fontSize: 12 }}
                             >
-                              GPS SMS ↗
+                              GPS SMS â†—
                             </a>
                             {!c.isPrimary && (
                               <button
@@ -865,7 +865,7 @@ export default function RideSafetyShield() {
                 <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
                   <div>
                     <div className="ciq-kicker" style={{ color: "#003399" }}>
-                      ★ Full Emergency Numbers Directory ({filteredDirectory.length} of {EMERGENCY_DIRECTORY.length} Services)
+                      â˜… Full Emergency Numbers Directory ({filteredDirectory.length} of {EMERGENCY_DIRECTORY.length} Services)
                     </div>
                     <p className="ciq-note" style={{ marginTop: 3 }}>
                       Verified Police, Ambulance, Fire, Domestic Abuse, Mental Health, Cyber/MoMo
@@ -979,7 +979,7 @@ export default function RideSafetyShield() {
                             }
                             style={{ minHeight: 36, padding: "6px 12px", fontSize: 12 }}
                           >
-                            {line.channel === "SMS" ? `Text ${line.number} ↗` : `Call ${line.number} ↗`}
+                            {line.channel === "SMS" ? `Text ${line.number} â†—` : `Call ${line.number} â†—`}
                           </a>
                           {line.channel === "CALL" && (
                             <button
@@ -1008,7 +1008,7 @@ export default function RideSafetyShield() {
                     className="ciq-btn-outline"
                     style={{ flex: "1 1 180px" }}
                   >
-                    Open GPS Pin in Maps ↗
+                    Open GPS Pin in Maps â†—
                   </a>
                   <button
                     type="button"
@@ -1059,7 +1059,7 @@ export default function RideSafetyShield() {
         >
           <div className="ciq-modal" style={{ maxWidth: 640 }} onClick={(e) => e.stopPropagation()}>
             <div className="ciq-cue-fullscreen" style={{ borderColor: "#FFCC00" }}>
-              <div className="ciq-pill-gold">★ CARBONIQ RIDER SAFETY CARD</div>
+              <div className="ciq-pill-gold">â˜… CARBONIQ RIDER SAFETY CARD</div>
               <h2 id="ciq-sos-help-title" className="ciq-cue-text">
                 PLEASE STOP AT A SAFE, WELL-LIT PUBLIC PLACE NOW
               </h2>
@@ -1080,14 +1080,14 @@ export default function RideSafetyShield() {
                   href={`tel:${encodeURIComponent(cleanPhone)}`}
                   className="ciq-sos-link-btn ciq-sos-call-btn"
                 >
-                  Call {cleanPhone} ↗
+                  Call {cleanPhone} â†—
                 </a>
                 {primaryContact && (
                   <a
                     href={buildSmsHref(primaryContact.phone)}
                     className="ciq-sos-link-btn ciq-sos-sms-btn"
                   >
-                    GPS SMS {primaryContact.name} ↗
+                    GPS SMS {primaryContact.name} â†—
                   </a>
                 )}
                 <button
@@ -1095,7 +1095,7 @@ export default function RideSafetyShield() {
                   className="ciq-btn-gold"
                   onClick={() => setShowFullScreenHelp(false)}
                 >
-                  Close Card ✕
+                  Close Card âœ•
                 </button>
               </div>
             </div>

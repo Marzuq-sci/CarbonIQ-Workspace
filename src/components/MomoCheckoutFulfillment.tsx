@@ -64,7 +64,7 @@ const TIER_CATALOG: TierSpec[] = [
     name: "CSV & Climate Inventory Starter",
     amountGhs: 18,
     amountUsd: "$1.50",
-    amountEur: "€1.40",
+    amountEur: "EUR 1.40",
     billingCycle: "One-time single CSV audit",
     scaleTag: "Up to 2,000 CSV rows · 500-draw MC",
     voucherScope: "CSV_STUDIO",
@@ -97,9 +97,9 @@ const TIER_CATALOG: TierSpec[] = [
     name: "10,000-Unit QUBO, MCMC & CBAM Pro",
     amountGhs: 45,
     amountUsd: "$3.80",
-    amountEur: "€3.50",
+    amountEur: "EUR 3.50",
     billingCycle: "Per pass / research pack",
-    scaleTag: "Exact n≤12 + 30q VPP + 10k Units",
+    scaleTag: "Exact nâ‰¤12 + 30q VPP + 10k Units",
     voucherScope: "QUBIT_PRO",
     executiveSummary:
       "Unlocks the full Climate Scientist QUBO Studio, 10,000-unit global corridor/grid optimization exports, custom matrix benchmarking, and publication-ready QPU & manuscript files.",
@@ -130,7 +130,7 @@ const TIER_CATALOG: TierSpec[] = [
     name: "1,000,000-Unit Planetary Lattice & HPC Pass",
     amountGhs: 145,
     amountUsd: "$12.30",
-    amountEur: "€11.40",
+    amountEur: "EUR 11.40",
     billingCycle: "Per planetary pass (includes Tiers 1 & 2)",
     scaleTag: "N = 1,000,000 Units · Sparse HPC",
     voucherScope: "PLANETARY_1M",
@@ -151,7 +151,7 @@ const TIER_CATALOG: TierSpec[] = [
       "University labs running multi-region carbon/grid optimization benchmarks on local clusters or Google Colab.",
     ],
     honestBoundaries: [
-      "1,000,000 units represent macroscopic binary decision variables / lattice degrees of freedom solved via sparse O(N) annealing and block aggregation—never a 2^1,000,000 entangled quantum statevector.",
+      "1,000,000 units represent macroscopic binary decision variables / lattice degrees of freedom solved via sparse O(N) annealing and block aggregation-never a 2^1,000,000 entangled quantum statevector.",
       "HPC Python scripts execute on your own workstation, university cluster, or Colab GPU (hosted cloud A100 runtime is not bundled at this modest price).",
     ],
   },
@@ -162,7 +162,7 @@ const TIER_CATALOG: TierSpec[] = [
     name: "Institutional Lab / Ministry Monthly",
     amountGhs: 450,
     amountUsd: "$38.20",
-    amountEur: "€35.30",
+    amountEur: "EUR 35.30",
     billingCycle: "30-day ALL-scope institutional pass",
     scaleTag: "Unlimited · ALL Scopes · 30 Days",
     voucherScope: "ALL",
@@ -171,7 +171,7 @@ const TIER_CATALOG: TierSpec[] = [
     engineDetails: [
       "Unlocks ALL cryptographic scopes (CSV_STUDIO + QUBIT_PRO + PLANETARY_1M + CBAM_PACK) with wildcard dataset digest ('*').",
       "Works 100% offline in both the installed desktop/mobile PWA and the compiled Android APK via WebCrypto ECDSA P-256 verification.",
-      "Covers EU CBAM Q3 2026 (€82.32/t), UK CBAM (Jan 2027), and EU IR 2026/2498 Article 9 foreign carbon pricing deductions.",
+      "Covers EU CBAM Q3 2026 (EUR 82.32/t), UK CBAM (Jan 2027), and EU IR 2026/2498 Article 9 foreign carbon pricing deductions.",
     ],
     deliverables: [
       { file: "Unlimited CSV Studio Audits", detail: "Run and export unlimited fleet, utility, and metal-batch CSV datasets with zero per-file voucher friction." },
@@ -482,14 +482,14 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
 
         <span className="ciq-pay-status-badge" data-unlocked={proActive ? "true" : "false"}>
           {proActive
-            ? `VERIFIED (${verifiedVoucherId || "ECDSA"} · ${verifiedScope || "PRO"}) ✓`
+            ? `VERIFIED (${verifiedVoucherId || "ECDSA"} · ${verifiedScope || "PRO"}) âœ“`
             : "LOCKED · PENDING VOUCHER"}
         </span>
       </div>
 
       {/* STEP 1: Interactive 4-Tier Card Selector */}
       <div className="ciq-pay-block">
-        <div className="ciq-pay-box-label">Step 1 — Select One of the 4 Tiers</div>
+        <div className="ciq-pay-box-label">Step 1 - Select One of the 4 Tiers</div>
         <div className="ciq-tier-grid" role="radiogroup" aria-label="CarbonIQ 4-tier pricing lineup">
           {TIER_CATALOG.map((tier) => {
             const active = tier.id === selectedId;
@@ -531,10 +531,10 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
         <div className="ciq-dossier-head">
           <div>
             <div className="ciq-pay-box-label">
-              Step 2 — Pre-Payment Dossier: What You Are Paying For &amp; Exactly What It Does
+              Step 2 - Pre-Payment Dossier: What You Are Paying For &amp; Exactly What It Does
             </div>
             <h4 className="ciq-dossier-title">
-              {selectedTier.tierLabel}: {selectedTier.name} — GHS {selectedTier.amountGhs}.00 (
+              {selectedTier.tierLabel}: {selectedTier.name} - GHS {selectedTier.amountGhs}.00 (
               {selectedTier.amountUsd} / {selectedTier.amountEur})
             </h4>
           </div>
@@ -618,14 +618,14 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
 
       {/* STEP 3: Payment Rails or Signed CIQ1 Redemption */}
       <div className="ciq-pay-block">
-        <div className="ciq-pay-box-label">Step 3 — Choose Payment Rail or Redeem Signed CIQ1 Voucher</div>
+        <div className="ciq-pay-box-label">Step 3 - Choose Payment Rail or Redeem Signed CIQ1 Voucher</div>
         <div className="ciq-pay-rails" role="tablist" aria-label="Payment or verification rail">
           {(
             [
               { id: "BANK_TRANSFER", label: "1. Bank Transfer (GHS)" },
               { id: "MOMO_MANUAL", label: "2. MTN MoMo (*170#)" },
               { id: "GATEWAY_LINK", label: "3. Paystack / Hubtel" },
-              { id: "CIQ1_VOUCHER", label: "4. Redeem Signed CIQ1 Voucher ✓" },
+              { id: "CIQ1_VOUCHER", label: "4. Redeem Signed CIQ1 Voucher âœ“" },
             ] as const
           ).map((tab) => (
             <button
@@ -672,7 +672,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
               className="ciq-pay-copy-btn"
             >
               {copiedKey === "bank_acct"
-                ? "Copied ✓"
+                ? "Copied âœ“"
                 : BANK_SETTLEMENT.accountNumber
                 ? "Copy Account Number"
                 : "Copy Invoice Request"}
@@ -693,7 +693,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
               <div className="ciq-pay-box-label">Mobile Money Handset Settlement ({MOMO_SETTLEMENT.network})</div>
               <div className="ciq-pay-hint">
                 Dial <strong>{MOMO_SETTLEMENT.ussdCode}</strong> on your handset, transfer{" "}
-                <strong>GHS {selectedTier.amountGhs}.00</strong> via your invoice treasury details (or MoMo →
+                <strong>GHS {selectedTier.amountGhs}.00</strong> via your invoice treasury details (or MoMo â†’
                 Transfer to Bank), approve on your phone, and submit the Transaction Reference below to log a
                 pending verification order.
               </div>
@@ -714,7 +714,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
                 className="ciq-pay-copy-btn"
               >
                 {copiedKey === "momo_bank"
-                  ? "Copied ✓"
+                  ? "Copied âœ“"
                   : BANK_SETTLEMENT.accountNumber
                   ? "Copy Bank Account"
                   : "Copy Invoice Request"}
@@ -742,7 +742,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
               style={{ flex: 1, minWidth: 220 }}
             />
             <button type="button" onClick={handleOpenGateway} className="ciq-pay-primary-btn">
-              Launch Live Checkout ↗
+              Launch Live Checkout â†—
             </button>
           </div>
         </div>
@@ -811,7 +811,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
             {verifying
               ? "Verifying ECDSA P-256 Signature..."
               : rail === "CIQ1_VOUCHER"
-              ? `Verify Signature & Unlock ${selectedTier.tierLabel} Offline ✓`
+              ? `Verify Signature & Unlock ${selectedTier.tierLabel} Offline âœ“`
               : `Log Pending Order (${selectedTier.tierLabel} · GHS ${selectedTier.amountGhs}.00)`}
           </button>
           <span className="ciq-pay-hint">
@@ -834,7 +834,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
             <div key={r.receiptId} className="ciq-pay-receipt-row">
               <div>
                 <div className="font-mono text-xs font-bold">
-                  {r.receiptId} · {r.status === "VERIFIED_UNLOCKED" ? "VERIFIED ✓" : "PENDING LOCK"} · GHS{" "}
+                  {r.receiptId} · {r.status === "VERIFIED_UNLOCKED" ? "VERIFIED âœ“" : "PENDING LOCK"} · GHS{" "}
                   {r.amountGhs.toFixed(2)} ({r.amountUsd})
                 </div>
                 <div className="ciq-pay-hint">
@@ -850,7 +850,7 @@ export default function MomoCheckoutFulfillment(props: Record<string, unknown>) 
                     }
                     className="ciq-pay-copy-btn"
                   >
-                    {copiedKey === `req_${r.receiptId}` ? "Copied Request ✓" : "Copy Request"}
+                    {copiedKey === `req_${r.receiptId}` ? "Copied Request âœ“" : "Copy Request"}
                   </button>
                 )}
                 <button

@@ -133,25 +133,25 @@ export default function VaultAndCbamView({
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
             <div className="rounded-2xl border border-blue-500/40 bg-blue-950/30 p-4 text-xs">
-              <div className="font-black text-blue-300">LEVEL 1 — PUBLIC (Look · Feel · Tilt)</div>
+              <div className="font-black text-blue-300">LEVEL 1 - PUBLIC (Look · Feel · Tilt)</div>
               <p className="mt-1 text-slate-200">
                 <strong>Cedi:</strong> Intaglio ridges, tactile bars, tilt patch, compact tropical
-                substrate, bi-metallic GH¢2/GH¢1 coins. <strong>GBP:</strong> Polymer substrate,
-                transparent foil window, hologram, 12-sided £1 coin.
+                substrate, bi-metallic GHÂ¢2/GHÂ¢1 coins. <strong>GBP:</strong> Polymer substrate,
+                transparent foil window, hologram, 12-sided GBP 1 coin.
               </p>
             </div>
             <div className="rounded-2xl border border-amber-500/40 bg-amber-950/30 p-4 text-xs">
-              <div className="font-black text-amber-300">LEVEL 2 — RETAIL / ATM (UV · Microprint)</div>
+              <div className="font-black text-amber-300">LEVEL 2 - RETAIL / ATM (UV · Microprint)</div>
               <p className="mt-1 text-slate-200">
                 UV-fluorescent threads &amp; numerals glow brightly over a non-fluorescent base;
                 microprinting and magnetic serials verified by ATMs &amp; official BoG Cedi app.
               </p>
             </div>
             <div className="rounded-2xl border border-purple-500/40 bg-purple-950/30 p-4 text-xs">
-              <div className="font-black text-purple-300">LEVEL 3 — FORENSIC (Central Bank)</div>
+              <div className="font-black text-purple-300">LEVEL 3 - FORENSIC (Central Bank)</div>
               <p className="mt-1 text-slate-200">
                 Covert chemical/spectral taggants validated exclusively on BoG / BoE high-speed
-                sorters (GH¢1 note held back briefly for additional security upgrades).
+                sorters (GHÂ¢1 note held back briefly for additional security upgrades).
               </p>
             </div>
             <div className="rounded-2xl border border-rose-500/40 bg-rose-950/30 p-4 text-xs">

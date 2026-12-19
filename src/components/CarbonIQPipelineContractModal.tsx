@@ -186,7 +186,7 @@ export default function CarbonIQPipelineContractModal() {
             status: "error",
             title: `Exact Browser Solver Limit: Found ${n} variables`,
             details:
-              "This instant schema validator solves exact 2^N ground states for 1–14 variables in-browser. For 15–100+ variables, use the Research Lab annealing engine or export to Colab/D-Wave.",
+              "This instant schema validator solves exact 2^N ground states for 1â€“14 variables in-browser. For 15â€“100+ variables, use the Research Lab annealing engine or export to Colab/D-Wave.",
           });
           return;
         }
@@ -304,7 +304,7 @@ export default function CarbonIQPipelineContractModal() {
       rawSum += pm;
       calSum += pm / bias;
     }
-    const summary = `${rows} sensor readings · Raw mean ${(rawSum / rows).toFixed(2)} µg/m³ → RH-corrected ${(calSum / rows).toFixed(2)} µg/m³`;
+    const summary = `${rows} sensor readings · Raw mean ${(rawSum / rows).toFixed(2)} Âµg/mÂ³ â†’ RH-corrected ${(calSum / rows).toFixed(2)} Âµg/mÂ³`;
     recordFreePassRun("CSV_AIR", file.name, summary);
     setValidationMsg({
       status: "ok",
@@ -351,7 +351,7 @@ export default function CarbonIQPipelineContractModal() {
             className="ciq-specs-close"
             aria-label="Close specifications modal"
           >
-            ✕ Close
+            âœ• Close
           </button>
         </div>
 
@@ -382,8 +382,8 @@ export default function CarbonIQPipelineContractModal() {
           {tab === "promises" && (
             <div className="ciq-specs-section">
               <p>
-                Every stakeholder in the CarbonIQ pipeline—citizens, waste hubs, CBAM exporters, and
-                researchers—should know <strong>exactly</strong> what this app computes live vs. where
+                Every stakeholder in the CarbonIQ pipeline-citizens, waste hubs, CBAM exporters, and
+                researchers-should know <strong>exactly</strong> what this app computes live vs. where
                 external verification or external hardware begins:
               </p>
               <table className="ciq-specs-table">
@@ -408,11 +408,11 @@ export default function CarbonIQPipelineContractModal() {
                   <tr>
                     <td><strong>Exporters &amp; Regulators</strong></td>
                     <td>100% client-side CSV CO2e auditing, two-stage compliance checks, and clean print/PDF dossiers aligned to EU Reg. 2023/956.</td>
-                    <td>Pre-verifier audit preparation only—does not legally replace an EU-accredited CBAM verifier.</td>
+                    <td>Pre-verifier audit preparation only-does not legally replace an EU-accredited CBAM verifier.</td>
                   </tr>
                   <tr>
                     <td><strong>Researchers</strong></td>
-                    <td>10 free custom-file evaluation passes, exact 2^N QUBO (N≤14), SA/VNA/Monte Carlo offline solvers, plus OpenQASM 3.0 &amp; Python exports.</td>
+                    <td>10 free custom-file evaluation passes, exact 2^N QUBO (Nâ‰¤14), SA/VNA/Monte Carlo offline solvers, plus OpenQASM 3.0 &amp; Python exports.</td>
                     <td>Browser does not run physical qubits; QPU execution runs externally via exported .qasm / FQkit / Qiskit / Colab files.</td>
                   </tr>
                 </tbody>
@@ -525,25 +525,25 @@ export default function CarbonIQPipelineContractModal() {
                 <tbody>
                   <tr>
                     <td><strong>QUBO (Quadratic Unconstrained Binary Optimization)</strong></td>
-                    <td>Binary decision graph / <code>.json</code> linear weights Q_ii, couplings Q_ij, and penalty λ₁.</td>
-                    <td>min xᵀQx over x ∈ &#123;0,1&#125;ⁿ (exact 2ⁿ search for N≤14; SA/VCA for N≥30).</td>
-                    <td>Optimal bitstring |x*⟩, ground energy E*, constraint residual ‖Ax*−b‖₂, plus OpenQASM 3.0 (.qasm), FQkit (.py), and D-Wave BQM (.json).</td>
+                    <td>Binary decision graph / <code>.json</code> linear weights Q_ii, couplings Q_ij, and penalty Î»â‚.</td>
+                    <td>min xáµ€Qx over x âˆˆ &#123;0,1&#125;â¿ (exact 2â¿ search for Nâ‰¤14; SA/VCA for Nâ‰¥30).</td>
+                    <td>Optimal bitstring |x*âŸ©, ground energy E*, constraint residual â€–Ax*âˆ’bâ€–â‚‚, plus OpenQASM 3.0 (.qasm), FQkit (.py), and D-Wave BQM (.json).</td>
                   </tr>
                   <tr>
                     <td><strong>Antithetic Welford Monte Carlo</strong></td>
-                    <td>Sensor <code>.csv</code> or GAMA PM2.5 baselines, noise σ, coastal RH %, draw count N, PRNG seed.</td>
+                    <td>Sensor <code>.csv</code> or GAMA PM2.5 baselines, noise Ïƒ, coastal RH %, draw count N, PRNG seed.</td>
                     <td>Variance-reduced stochastic sampling with online Welford mean/variance &amp; RH bias correction.</td>
-                    <td>Mean reduction %, 95% CI (O(N⁻¹/²)), P10/P50/P90 percentiles, SVG convergence plot, downloadable .csv and NumPy .py script.</td>
+                    <td>Mean reduction %, 95% CI (O(Nâ»Â¹/Â²)), P10/P50/P90 percentiles, SVG convergence plot, downloadable .csv and NumPy .py script.</td>
                   </tr>
                   <tr>
                     <td><strong>Parallel Tempering MCMC (PT-MCMC)</strong></td>
-                    <td>QUBO energy table, sweep count, and geometric inverse-temperature ladder β₁…β₆.</td>
+                    <td>QUBO energy table, sweep count, and geometric inverse-temperature ladder Î²â‚â€¦Î²â‚†.</td>
                     <td>Coupled thermal replicas with Metropolis adjacent-replica swaps to escape local minima.</td>
-                    <td>Per-replica ⟨E⟩_β, heat capacity Cv(β), swap acceptance rate %, and ground-state hitting probability.</td>
+                    <td>Per-replica âŸ¨EâŸ©_Î², heat capacity Cv(Î²), swap acceptance rate %, and ground-state hitting probability.</td>
                   </tr>
                   <tr>
                     <td><strong>30-Qubit VPP Binary VCA vs. SA</strong></td>
-                    <td>5 flexible EV/cold-chain clusters × 6 time slots (30 binary vars) + grid CO2 intensity.</td>
+                    <td>5 flexible EV/cold-chain clusters Ã— 6 time slots (30 binary vars) + grid CO2 intensity.</td>
                     <td>Variational Classical Annealing (factorized softmax policy) benchmarked against Simulated Annealing.</td>
                     <td>20:00 GMT peak-shaving %, daily kg CO2 avoided, 3-series load bar chart, and reproducible PyTorch/Python benchmark.</td>
                   </tr>
@@ -558,7 +558,7 @@ export default function CarbonIQPipelineContractModal() {
                 <h3>Your Evaluation Allowance: {passesLeft} / {MAX_FREE_PASSES} Free Passes Remaining</h3>
                 <p>
                   Every researcher and evaluator starts with <strong>10 free custom-file passes</strong>{" "}
-                  stored locally in this browser—no signup, no credit card, and no hidden data collection.
+                  stored locally in this browser-no signup, no credit card, and no hidden data collection.
                 </p>
                 <ul className="ciq-specs-list">
                   <li><strong>Always Unlimited &amp; Free (0 passes):</strong> Built-in Accra benchmarks, template downloads, schema error checks, 3D globe, weather, and MIT Python/Colab scripts.</li>

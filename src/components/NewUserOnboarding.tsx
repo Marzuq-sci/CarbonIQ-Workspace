@@ -59,7 +59,7 @@ const PLAYBOOKS: PlaybookItem[] = [
     targetTab: "corridors",
     actionLabel: "Open CBAM Workbench",
     instruction:
-      "Evaluate EU 50t and UK £50k thresholds, Article 9 / HMRC foreign carbon price deductions, and two-stage Gate + Hub weighbridge locks.",
+      "Evaluate EU 50t and UK GBP 50k thresholds, Article 9 / HMRC foreign carbon price deductions, and two-stage Gate + Hub weighbridge locks.",
   },
   {
     id: "earth_precision",
@@ -357,7 +357,7 @@ export default function NewUserOnboarding() {
 
               <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                 <button type="button" onClick={() => setActiveTab("role")} className="ciq-pay-primary-btn">
-                  Choose Role &amp; Language →
+                  Choose Role &amp; Language â†’
                 </button>
                 <button type="button" onClick={() => setActiveTab("playbooks")} className="ciq-inline-btn">
                   Browse Module Playbooks
@@ -464,7 +464,7 @@ export default function NewUserOnboarding() {
                     onClick={() => handleJumpToModule(pb.targetTab)}
                     className="ciq-pay-primary-btn"
                   >
-                    {pb.actionLabel} →
+                    {pb.actionLabel} â†’
                   </button>
                 </div>
               ))}
@@ -514,7 +514,7 @@ export default function NewUserOnboarding() {
                           flex: 1,
                         }}
                       >
-                        <span className="ciq-check-box">{done ? "✓" : idx + 1}</span>
+                        <span className="ciq-check-box">{done ? "âœ“" : idx + 1}</span>
                         <span>
                           <span style={{ display: "block", fontSize: 12.5, fontWeight: 700, textDecoration: done ? "line-through" : "none" }}>
                             {item.title}
@@ -525,7 +525,7 @@ export default function NewUserOnboarding() {
                         </span>
                       </button>
                       <button type="button" onClick={() => handleJumpToModule(item.targetTab)} className="ciq-inline-btn">
-                        Open →
+                        Open â†’
                       </button>
                     </div>
                   );

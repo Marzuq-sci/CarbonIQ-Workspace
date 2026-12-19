@@ -69,7 +69,7 @@ export default function StreetCoverView({
           Layer 1 · Street Night Cover
         </div>
         <h1 className="mt-3 text-2xl font-black leading-tight tracking-tight sm:text-3xl">
-          Built for real Accra streets—not luxury-SUV myths.
+          Built for real Accra streets-not luxury-SUV myths.
         </h1>
         <p className={`mt-2 text-sm leading-relaxed ${muted}`}>
           Zero login walls, zero PIN prompts, honest rail status, and full technical documentation

@@ -51,7 +51,7 @@ export default class RegistryFaultBoundary extends React.Component<Props, State>
         <section className="ciq-card" role="alert">
           <div className="ciq-header">
             <div className="ciq-pills-row">
-              <span className="ciq-pill-gold">★ Fault Confined · Registry Safe</span>
+              <span className="ciq-pill-gold">â˜… Fault Confined · Registry Safe</span>
             </div>
             <h2 className="ciq-title">{this.props.moduleName} Isolated</h2>
             <p className="ciq-subtitle">

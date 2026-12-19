@@ -85,7 +85,7 @@ const PACKAGES: PackageSpec[] = [
     name: "Carbon & SLCP Footprint Audit",
     priceGhs: 15,
     priceUsd: "$1.50",
-    priceEur: "€1.40",
+    priceEur: "EUR 1.40",
     badge: "Modest Starter",
     summary:
       "Turns any fleet, commute, fuel, or utility CSV into verified CO2e & PM2.5 hotspot rankings with actionable reduction targets.",
@@ -100,7 +100,7 @@ const PACKAGES: PackageSpec[] = [
     name: "QUBO + Monte Carlo Stress Test",
     priceGhs: 25,
     priceUsd: "$2.50",
-    priceEur: "€2.30",
+    priceEur: "EUR 2.30",
     badge: "Most Popular",
     summary:
       "Runs 500 seeded Monte Carlo draws (P10 / P50 / P90 confidence bands) plus simulated annealing optimization across your CSV values.",
@@ -115,13 +115,13 @@ const PACKAGES: PackageSpec[] = [
     name: "EU 2026 / UK 2027 CBAM Pre-Audit Pack",
     priceGhs: 35,
     priceUsd: "$3.50",
-    priceEur: "€3.20",
+    priceEur: "EUR 3.20",
     badge: "Exporter Pack",
     summary:
-      "Maps metal batch CSVs against EU 50-tonne & UK £50k thresholds, Default vs. Actual SEE savings, and deterministic batch hashes.",
+      "Maps metal batch CSVs against EU 50-tonne & UK GBP 50k thresholds, Default vs. Actual SEE savings, and deterministic batch hashes.",
     deliverables: [
-      "EU 50t mass & UK £50k rolling threshold check",
-      "Default vs. Verified Scrap liability comparison (€ / £)",
+      "EU 50t mass & UK GBP 50k rolling threshold check",
+      "Default vs. Verified Scrap liability comparison (EUR  / GBP )",
       "Pre-audit provenance CSV & verifier-ready JSON register",
     ],
   },
@@ -366,10 +366,10 @@ function runCsvAnalysis(csv: ParsedCsv, packageId: PackageId): AnalysisOutput {
       headlineLabel: "Cumulative CBAM Net Mass",
       headlineValue: `${totalTonnes.toFixed(2)} t (${totalTonnes > 50 ? "Above 50t EU Gate" : "Under 50t EU Gate"})`,
       secondaryLabel: "UK Rolling Value Check",
-      secondaryValue: `£${Math.round(totalValGbp).toLocaleString()} (${totalValGbp >= 50000 ? "Above £50k UK Gate" : "Under £50k UK Gate"})`,
+      secondaryValue: `GBP ${Math.round(totalValGbp).toLocaleString()} (${totalValGbp >= 50000 ? "Above GBP 50k UK Gate" : "Under GBP 50k UK Gate"})`,
       savingsLabel: "Verified Scrap Liability Savings",
-      savingsValue: `€${Math.round(savedEur).toLocaleString()} (${totalDefEur > 0 ? ((savedEur / totalDefEur) * 100).toFixed(1) : "0.0"}%)`,
-      confidenceNote: `500-draw EU ETS volatility range: P10 €${Math.round(quantile(draws, 0.1)).toLocaleString()} · P50 €${Math.round(quantile(draws, 0.5)).toLocaleString()} · P90 €${Math.round(quantile(draws, 0.9)).toLocaleString()}. Pre-audit pack only; does not replace accredited verifiers.`,
+      savingsValue: `EUR ${Math.round(savedEur).toLocaleString()} (${totalDefEur > 0 ? ((savedEur / totalDefEur) * 100).toFixed(1) : "0.0"}%)`,
+      confidenceNote: `500-draw EU ETS volatility range: P10 EUR ${Math.round(quantile(draws, 0.1)).toLocaleString()} Â· P50 EUR ${Math.round(quantile(draws, 0.5)).toLocaleString()} Â· P90 EUR ${Math.round(quantile(draws, 0.9)).toLocaleString()}. Pre-audit pack only; does not replace accredited verifiers.`,
       p10: quantile(draws, 0.1),
       p50: quantile(draws, 0.5),
       p90: quantile(draws, 0.9),
@@ -432,11 +432,11 @@ function runCsvAnalysis(csv: ParsedCsv, packageId: PackageId): AnalysisOutput {
       packageId,
       rowCount: computedRows.length,
       headlineLabel: "Annealed Emission Reduction",
-      headlineValue: `${meanPct.toFixed(1)}% (−${totalSavedKg.toFixed(1)} kg CO2e)`,
+      headlineValue: `${meanPct.toFixed(1)}% (Ã¢Ë†â€™${totalSavedKg.toFixed(1)} kg CO2e)`,
       secondaryLabel: "500-Draw Monte Carlo Median (P50)",
       secondaryValue: `${p50.toFixed(1)} kg CO2e saved`,
-      savingsLabel: "90% Confidence Band (P10 – P90)",
-      savingsValue: `${p10.toFixed(1)} – ${p90.toFixed(1)} kg CO2e`,
+      savingsLabel: "90% Confidence Band (P10 Ã¢â‚¬â€œ P90)",
+      savingsValue: `${p10.toFixed(1)} Ã¢â‚¬â€œ ${p90.toFixed(1)} kg CO2e`,
       confidenceNote:
         "Deterministic Mulberry32 PRNG across 500 log-normal weather/demand perturbations + QUBO solar-window shift optimization.",
       p10,
@@ -497,9 +497,9 @@ function runCsvAnalysis(csv: ParsedCsv, packageId: PackageId): AnalysisOutput {
     headlineLabel: "Baseline CSV Footprint",
     headlineValue: `${totalBaseKg.toFixed(1)} kg CO2e (${(totalBaseKg / 1000).toFixed(3)} t)`,
     secondaryLabel: "Mean PM2.5 Exposure",
-    secondaryValue: `${avgPm.toFixed(1)} µg/m³`,
+    secondaryValue: `${avgPm.toFixed(1)} Ã‚Âµg/mÃ‚Â³`,
     savingsLabel: "Clean-Corridor / EV Cut Potential",
-    savingsValue: `−${savedKg.toFixed(1)} kg CO2e (${pct.toFixed(1)}%)`,
+    savingsValue: `Ã¢Ë†â€™${savedKg.toFixed(1)} kg CO2e (${pct.toFixed(1)}%)`,
     confidenceNote:
       "Emission factors calibrated for urban diesel/petrol baselines with PM2.5 hotspot flagging; ready for fleet or municipal planning.",
     p10: savedKg * 0.88,
@@ -546,7 +546,7 @@ export default function CsvResultsWizard() {
   const formatModestPrice = (pkg: PackageSpec) => {
     if (displayCurrency === "USD") return pkg.priceUsd;
     if (displayCurrency === "EUR") return pkg.priceEur;
-    if (displayCurrency === "GBP") return `£${(pkg.priceGhs * 0.08).toFixed(2)}`;
+    if (displayCurrency === "GBP") return `GBP ${(pkg.priceGhs * 0.08).toFixed(2)}`;
     return `GHS ${pkg.priceGhs}`;
   };
 
@@ -599,10 +599,10 @@ export default function CsvResultsWizard() {
     const id = `CIQ-CSV-${fnvHash(`${parsedCsv.digest}|${refValue}|${nowIso}`).slice(4)}`;
     const statusLabel =
       mode === "CIQ1_VOUCHER"
-        ? "VERIFIED · ECDSA P-256 CIQ1 VOUCHER UNLOCKED"
+        ? "VERIFIED Â· ECDSA P-256 CIQ1 VOUCHER UNLOCKED"
         : mode === "MOMO_TX_REF"
-        ? "UNLOCKED · MOMO REF LOGGED (TREASURY RECONCILED WITHIN 24H GMT)"
-        : "SAMPLE PREVIEW · DEMO CSV UNLOCKED";
+        ? "UNLOCKED Â· MOMO REF LOGGED (TREASURY RECONCILED WITHIN 24H GMT)"
+        : "SAMPLE PREVIEW Â· DEMO CSV UNLOCKED";
 
     setReceipt({
       receiptId: id,
@@ -717,7 +717,7 @@ export default function CsvResultsWizard() {
       `- **Receipt ID:** ${receipt.receiptId}`,
       `- **Issued (UTC):** ${receipt.issuedUtc}`,
       `- **Package:** ${activePkg.name} (GHS ${receipt.amountGhs} / ${receipt.amountUsd})`,
-      `- **Source CSV:** ${parsedCsv.filename} (${parsedCsv.rows.length} rows · Digest ${parsedCsv.digest})`,
+      `- **Source CSV:** ${parsedCsv.filename} (${parsedCsv.rows.length} rows Â· Digest ${parsedCsv.digest})`,
       `- **Status:** ${receipt.statusLabel}`,
       ``,
       `## Headline Findings`,
@@ -803,10 +803,10 @@ export default function CsvResultsWizard() {
                 }}
                 className="inline-flex rounded-full border px-3 py-0.5 text-[11px] font-bold"
               >
-                Worldwide CSV Studio · Modest Pay-Per-Run ({formatModestPrice(PACKAGES[0])} – {formatModestPrice(PACKAGES[2])})
+                Worldwide CSV Studio Â· Modest Pay-Per-Run ({formatModestPrice(PACKAGES[0])} Ã¢â‚¬â€œ {formatModestPrice(PACKAGES[2])})
               </span>
               <h2 className="mt-2 text-lg font-extrabold">
-                Upload Any `.csv` → Run Optimization &amp; Audit → Pay a Modest Fee → Download Full Results
+                Upload Any .csv Ã¢â€ â€™ Run Optimization &amp; Audit Ã¢â€ â€™ Pay a Modest Fee Ã¢â€ â€™ Download Full Results
               </h2>
               <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-1 text-xs leading-relaxed">
                 Zero setup required. Upload your fleet, utility, or metal-batch spreadsheet, preview live findings,
@@ -838,7 +838,7 @@ export default function CsvResultsWizard() {
               >
                 <div className="font-extrabold">{parsedCsv.filename}</div>
                 <div style={{ color: "var(--ciq-muted, #475569)" }}>
-                  {parsedCsv.rows.length} rows · {parsedCsv.headers.length} cols · {parsedCsv.digest}
+                  {parsedCsv.rows.length} rows Â· {parsedCsv.headers.length} cols Â· {parsedCsv.digest}
                 </div>
               </div>
             )}
@@ -874,7 +874,7 @@ export default function CsvResultsWizard() {
                   }}
                   className="min-h-[36px] rounded-xl border px-2.5 py-1.5 text-center text-xs font-extrabold transition disabled:opacity-50"
                 >
-                  {done ? "✓ " : ""}
+                  {done ? "Ã¢Å“â€œ " : ""}
                   {s.title}
                 </button>
               );
@@ -902,10 +902,10 @@ export default function CsvResultsWizard() {
                 >
                   CSV
                 </div>
-                <h3 className="mt-3 text-base font-extrabold">Drop your `.csv` spreadsheet here</h3>
+                <h3 className="mt-3 text-base font-extrabold">Drop your .csv spreadsheet here</h3>
                 <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-1 max-w-lg text-xs leading-relaxed">
-                  Supports comma, semicolon, or tab-separated `.csv` files up to 5 MB (processed privately on your
-                  device—raw rows never leave your browser).
+                  Supports comma, semicolon, or tab-separated .csv files up to 5 MB (processed privately on your
+                  device-raw rows never leave your browser).
                 </p>
 
                 <label
@@ -915,7 +915,7 @@ export default function CsvResultsWizard() {
                   }}
                   className="mt-4 inline-flex min-h-[40px] cursor-pointer items-center rounded-xl px-5 py-2 text-xs font-extrabold shadow"
                 >
-                  <span>Choose `.csv` File from Device</span>
+                  <span>Choose .csv File from Device</span>
                   <input
                     type="file"
                     accept=".csv,text/csv"
@@ -931,7 +931,7 @@ export default function CsvResultsWizard() {
 
               <div className="mt-5">
                 <div style={{ color: "var(--ciq-muted, #475569)" }} className="text-[11px] font-bold uppercase tracking-wider">
-                  Or load a built-in sample `.csv` to test all 5 pages immediately:
+                  Or load a built-in sample .csv to test all 5 pages immediately:
                 </div>
                 <div className="mt-2.5 grid gap-3 md:grid-cols-3">
                   {PACKAGES.map((pkg) => (
@@ -959,7 +959,7 @@ export default function CsvResultsWizard() {
                       </div>
                       <div className="mt-1 text-xs font-extrabold">{pkg.name}</div>
                       <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-1 text-[11px] leading-relaxed">
-                        Load {SAMPLE_CSVS[pkg.id].filename} →
+                        Load {SAMPLE_CSVS[pkg.id].filename} Ã¢â€ â€™
                       </p>
                     </button>
                   ))}
@@ -973,7 +973,7 @@ export default function CsvResultsWizard() {
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h3 className="text-base font-extrabold">Page 2 — Verify Parsed CSV &amp; Pick Analysis Package</h3>
+                  <h3 className="text-base font-extrabold">Page 2 - Verify Parsed CSV &amp; Pick Analysis Package</h3>
                   <p style={{ color: "var(--ciq-muted, #475569)" }} className="text-xs">
                     Detected {parsedCsv.rows.length} rows, {parsedCsv.headers.length} columns, and{" "}
                     {parsedCsv.numericCols.length} numeric metric columns.
@@ -988,7 +988,7 @@ export default function CsvResultsWizard() {
                   }}
                   className="min-h-[34px] rounded-lg border px-3 py-1 text-xs font-bold"
                 >
-                  ← Upload Different CSV
+                  Ã¢â€ Â Upload Different CSV
                 </button>
               </div>
 
@@ -1015,7 +1015,7 @@ export default function CsvResultsWizard() {
                       >
                         {row.map((cell, cIdx) => (
                           <td key={cIdx} className="whitespace-nowrap px-3 py-1.5">
-                            {cell || "—"}
+                            {cell || "-"}
                           </td>
                         ))}
                       </tr>
@@ -1054,14 +1054,14 @@ export default function CsvResultsWizard() {
                           </div>
                           <div className="mt-1 text-sm font-extrabold">{pkg.name}</div>
                           <div style={{ color: "var(--ciq-muted, #475569)" }} className="font-mono text-[11px]">
-                            ≈ {pkg.priceUsd} · {pkg.priceEur} one-time run
+                            Ã¢â€°Ë† {pkg.priceUsd} Â· {pkg.priceEur} one-time run
                           </div>
                           <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-2 text-xs leading-relaxed">
                             {pkg.summary}
                           </p>
                           <ul className="mt-2.5 space-y-1 text-[11px]">
                             {pkg.deliverables.map((d) => (
-                              <li key={d}>• {d}</li>
+                              <li key={d}>Ã¢â‚¬Â¢ {d}</li>
                             ))}
                           </ul>
                         </div>
@@ -1081,7 +1081,7 @@ export default function CsvResultsWizard() {
                   }}
                   className="min-h-[40px] rounded-xl px-5 py-2 text-xs font-extrabold shadow"
                 >
-                  Run Engine &amp; Preview Results →
+                  Run Engine &amp; Preview Results Ã¢â€ â€™
                 </button>
               </div>
             </div>
@@ -1091,7 +1091,7 @@ export default function CsvResultsWizard() {
           {step === 3 && parsedCsv && analysis && (
             <div>
               <h3 className="text-base font-extrabold">
-                Page 3 — Computation Complete ({analysis.rowCount} Rows Processed)
+                Page 3 - Computation Complete ({analysis.rowCount} Rows Processed)
               </h3>
               <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-1 text-xs">
                 Review the headline findings below. Proceed to Page 4 to unlock the full row-by-row table, hashes,
@@ -1157,13 +1157,13 @@ export default function CsvResultsWizard() {
                 </p>
                 <div className="mt-3 grid gap-2 text-xs sm:grid-cols-3">
                   <div style={{ background: "var(--ciq-surface, #ffffff)" }} className="rounded-lg p-2.5 font-mono text-[11px]">
-                    Row 1 Preview: {analysis.rows[0]?.label} → {analysis.rows[0]?.savingsPct.toFixed(1)}% cut
+                    Row 1 Preview: {analysis.rows[0]?.label} Ã¢â€ â€™ {analysis.rows[0]?.savingsPct.toFixed(1)}% cut
                   </div>
                   <div style={{ background: "var(--ciq-surface, #ffffff)" }} className="rounded-lg p-2.5 font-mono text-[11px] opacity-60">
-                    Rows 2–{analysis.rowCount}: Full metrics &amp; FNV hashes unlocked on Page 5
+                    Rows 2Ã¢â‚¬â€œ{analysis.rowCount}: Full metrics &amp; FNV hashes unlocked on Page 5
                   </div>
                   <div style={{ background: "var(--ciq-surface, #ffffff)" }} className="rounded-lg p-2.5 font-mono text-[11px] opacity-60">
-                    Exports: .csv · .json · .md · Receipt .txt
+                    Exports: .csv Â· .json Â· .md Â· Receipt .txt
                   </div>
                 </div>
               </div>
@@ -1175,7 +1175,7 @@ export default function CsvResultsWizard() {
                   style={{ background: "var(--ciq-surface-alt, #f1f5f9)", borderColor: "var(--ciq-border, #d8e2ee)" }}
                   className="min-h-[38px] rounded-xl border px-4 py-1.5 text-xs font-bold"
                 >
-                  ← Back to Package Selection
+                  Ã¢â€ Â Back to Package Selection
                 </button>
                 <button
                   type="button"
@@ -1186,7 +1186,7 @@ export default function CsvResultsWizard() {
                   }}
                   className="min-h-[40px] rounded-xl px-5 py-2 text-xs font-extrabold shadow"
                 >
-                  Proceed to Modest Payment (GHS {activePkg.priceGhs} / {activePkg.priceUsd}) →
+                  Proceed to Modest Payment (GHS {activePkg.priceGhs} / {activePkg.priceUsd}) Ã¢â€ â€™
                 </button>
               </div>
             </div>
@@ -1201,7 +1201,7 @@ export default function CsvResultsWizard() {
                 className="rounded-xl border p-4"
               >
                 <div style={{ color: "var(--ciq-accent, #0f766e)" }} className="text-[11px] font-bold uppercase">
-                  Page 4 — Modest Checkout Summary
+                  Page 4 - Modest Checkout Summary
                 </div>
                 <h3 className="mt-1 text-base font-extrabold">{activePkg.name}</h3>
                 <div className="mt-2 font-mono text-2xl font-black" style={{ color: "var(--ciq-accent, #0f766e)" }}>
@@ -1246,7 +1246,7 @@ export default function CsvResultsWizard() {
                       }}
                       className="min-h-[36px] w-full rounded-xl border px-3 py-1.5 text-xs font-extrabold"
                     >
-                      Evaluating a Built-In Sample? Unlock Sample Results Free →
+                      Evaluating a Built-In Sample? Unlock Sample Results Free Ã¢â€ â€™
                     </button>
                   </div>
                 )}
@@ -1320,7 +1320,7 @@ export default function CsvResultsWizard() {
                     >
                       <div className="font-bold">PENDING ORDER: {pendingOrder.orderId}</div>
                       <div className="mt-0.5 opacity-80">
-                        Ref: {pendingOrder.reference} · CSV Digest: {pendingOrder.digest}
+                        Ref: {pendingOrder.reference} Â· CSV Digest: {pendingOrder.digest}
                       </div>
                       <button
                         type="button"
@@ -1339,7 +1339,7 @@ export default function CsvResultsWizard() {
                         }}
                         className="mt-2 rounded border px-2.5 py-1 text-[11px] font-bold"
                       >
-                        {copiedPending ? "Copied Verification Request ✓" : "Copy Verification Request for Voucher"}
+                        {copiedPending ? "Copied Verification Request Ã¢Å“â€œ" : "Copy Verification Request for Voucher"}
                       </button>
                     </div>
                   )}
@@ -1352,14 +1352,14 @@ export default function CsvResultsWizard() {
                     style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-border, #d8e2ee)" }}
                     className="min-h-[38px] rounded-xl border px-4 py-1.5 text-xs font-bold"
                   >
-                    ← Back
+                    Ã¢â€ Â Back
                   </button>
                   <button
                     type="submit"
                     style={{ background: "var(--ciq-signal, #15803d)", color: "#ffffff" }}
                     className="min-h-[40px] rounded-xl px-5 py-2 text-xs font-extrabold shadow"
                   >
-                    {voucherCode.trim() ? "Verify ECDSA Signature & Unlock Page 5 ✓" : "Log Pending Reference (Locked Until CIQ1 Voucher)"}
+                    {voucherCode.trim() ? "Verify ECDSA Signature & Unlock Page 5 Ã¢Å“â€œ" : "Log Pending Reference (Locked Until CIQ1 Voucher)"}
                   </button>
                 </div>
               </form>
@@ -1379,14 +1379,14 @@ export default function CsvResultsWizard() {
               >
                 <div>
                   <div style={{ color: "var(--ciq-signal, #15803d)" }} className="font-mono text-[11px] font-extrabold">
-                    ✓ {receipt.statusLabel}
+                    Ã¢Å“â€œ {receipt.statusLabel}
                   </div>
                   <h3 className="mt-0.5 text-base font-extrabold">
-                    Results Unlocked — Receipt {receipt.receiptId}
+                    Results Unlocked - Receipt {receipt.receiptId}
                   </h3>
                   <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-0.5 font-mono text-[11px]">
-                    Payer: {receipt.payerName} · Ref: {receipt.payerRef} · Paid: GHS {receipt.amountGhs.toFixed(2)} (
-                    {receipt.amountUsd}) · File: {receipt.filename}
+                    Payer: {receipt.payerName} Â· Ref: {receipt.payerRef} Â· Paid: GHS {receipt.amountGhs.toFixed(2)} (
+                    {receipt.amountUsd}) Â· File: {receipt.filename}
                   </p>
                 </div>
 
@@ -1458,11 +1458,11 @@ export default function CsvResultsWizard() {
                       <div className="flex justify-between font-mono">
                         <span className="font-bold">{r.label}</span>
                         <span>
-                          {r.baselineCostOrCo2.toFixed(1)} →{" "}
+                          {r.baselineCostOrCo2.toFixed(1)} Ã¢â€ â€™{" "}
                           <strong style={{ color: "var(--ciq-signal, #15803d)" }}>
                             {r.optimizedCostOrCo2.toFixed(1)}
                           </strong>{" "}
-                          (−{r.savingsPct.toFixed(1)}%)
+                          (Ã¢Ë†â€™{r.savingsPct.toFixed(1)}%)
                         </span>
                       </div>
                       <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-slate-300/40">
@@ -1519,7 +1519,7 @@ export default function CsvResultsWizard() {
                         <td className="px-3 py-1.5" style={{ color: "var(--ciq-signal, #15803d)" }}>
                           {r.optimizedCostOrCo2.toFixed(2)}
                         </td>
-                        <td className="px-3 py-1.5">−{r.savingsPct.toFixed(1)}%</td>
+                        <td className="px-3 py-1.5">Ã¢Ë†â€™{r.savingsPct.toFixed(1)}%</td>
                         <td className="px-3 py-1.5">{r.statusTag}</td>
                         <td className="px-3 py-1.5 opacity-75">{r.rowHash}</td>
                       </tr>

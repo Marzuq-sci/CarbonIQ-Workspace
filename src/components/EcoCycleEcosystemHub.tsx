@@ -45,7 +45,7 @@ const ECOSYSTEM_PROJECTS: EcosystemProject[] = [
     id: "upcycle-ghana",
     name: "UpCycle Ghana",
     tagline:
-      "Local Ghanaian upcycling initiative transforming textile and material waste into insulation, household goods, and fashion accessories—highlighted alongside Ghana's circular innovators by GSMA and local press.",
+      "Local Ghanaian upcycling initiative transforming textile and material waste into insulation, household goods, and fashion accessories-highlighted alongside Ghana's circular innovators by GSMA and local press.",
     category: "upcycling",
     relationBadge: "External Ecosystem Reference",
     location: "Ghana",
@@ -97,7 +97,7 @@ const ECOSYSTEM_PROJECTS: EcosystemProject[] = [
     id: "environment360",
     name: "Environment360",
     tagline:
-      "Operates the Green Complex in Dodowa—delivering hands-on green-skills bootcamps, circular product prototyping, eco-packaging, and waste-to-wealth entrepreneurship for youth and women.",
+      "Operates the Green Complex in Dodowa-delivering hands-on green-skills bootcamps, circular product prototyping, eco-packaging, and waste-to-wealth entrepreneurship for youth and women.",
     category: "upcycling",
     relationBadge: "External Ecosystem Reference",
     location: "Dodowa & Accra, Ghana",
@@ -149,7 +149,7 @@ const ECOSYSTEM_PROJECTS: EcosystemProject[] = [
     id: "akofresh",
     name: "AkoFresh",
     tagline:
-      "Solar-powered cold-storage preservation for smallholder farmers and market traders—cutting post-harvest food spoilage before organic produce rots into landfill methane (CH4).",
+      "Solar-powered cold-storage preservation for smallholder farmers and market traders-cutting post-harvest food spoilage before organic produce rots into landfill methane (CH4).",
     category: "organics",
     relationBadge: "External Ecosystem Reference",
     location: "Kumasi & Ghana",
@@ -240,7 +240,7 @@ const ECOSYSTEM_PROJECTS: EcosystemProject[] = [
     id: "toyola-energy",
     name: "Toyola Energy",
     tagline:
-      "Ghana-founded clean-cooking manufacturer producing high-efficiency cookstoves that cut household fuel use by 30–60%, lower indoor soot exposure, and abate greenhouse gas emissions.",
+      "Ghana-founded clean-cooking manufacturer producing high-efficiency cookstoves that cut household fuel use by 30â€“60%, lower indoor soot exposure, and abate greenhouse gas emissions.",
     category: "air_energy",
     relationBadge: "External Ecosystem Reference",
     location: "Accra & West Africa",
@@ -314,7 +314,7 @@ export default function EcoCycleEcosystemHub() {
           </h2>
           <p className="ciq-eco-subtitle">
             Jump straight into <strong>EcoCycle</strong> for AI waste &amp; scrap
-            scanning and hub weighbridge verification—or browse third-party
+            scanning and hub weighbridge verification-or browse third-party
             upcycling, circular-waste, cold-chain, EV, and clean-air initiatives
             including <strong>UpCycle Ghana</strong>, <strong>Recycle Up! Ghana</strong>,{" "}
             <strong>AkoFresh</strong>, <strong>Trashy Bags Africa</strong>,{" "}
@@ -330,7 +330,7 @@ export default function EcoCycleEcosystemHub() {
             className="ciq-eco-cta-primary"
           >
             <span>Launch EcoCycle App</span>
-            <span aria-hidden="true">↗</span>
+            <span aria-hidden="true">â†—</span>
           </a>
           <div className="ciq-eco-quick-links">
             <a
@@ -339,7 +339,7 @@ export default function EcoCycleEcosystemHub() {
               rel="noopener noreferrer"
               className="ciq-eco-cta-secondary"
             >
-              AI Scanner (/scan) ↗
+              AI Scanner (/scan) â†—
             </a>
             <a
               href="https://eco-cycle-app-iota.vercel.app/dashboard"
@@ -347,7 +347,7 @@ export default function EcoCycleEcosystemHub() {
               rel="noopener noreferrer"
               className="ciq-eco-cta-secondary"
             >
-              Hub Dashboard ↗
+              Hub Dashboard â†—
             </a>
           </div>
         </div>
@@ -434,7 +434,7 @@ export default function EcoCycleEcosystemHub() {
                   rel="noopener noreferrer"
                   className="ciq-eco-link-btn"
                 >
-                  {project.ctaLabel} ↗
+                  {project.ctaLabel} â†—
                 </a>
               </div>
             </article>

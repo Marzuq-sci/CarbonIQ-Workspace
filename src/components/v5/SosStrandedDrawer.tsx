@@ -59,7 +59,7 @@ export default function SosStrandedDrawer({
   const [gpsStatus, setGpsStatus] = useState<string>("Not requested yet (stays on device)");
   const [coords, setCoords] = useState<{ lat: number; lng: number } | null>(null);
   const [situation, setSituation] = useState<string>(
-    "Stranded / unsafe walking route (avoiding dark tracks/alleys) — moving to nearest lit main road or fuel station."
+    "Stranded / unsafe walking route (avoiding dark tracks/alleys) - moving to nearest lit main road or fuel station."
   );
 
   useEffect(() => {
@@ -93,7 +93,7 @@ export default function SosStrandedDrawer({
 
   const captureGps = () => {
     if (typeof navigator === "undefined" || !navigator.geolocation) {
-      setGpsStatus("Geolocation unavailable on this browser — type landmark manually.");
+      setGpsStatus("Geolocation unavailable on this browser - type landmark manually.");
       return;
     }
     setGpsStatus("Locking GPS coordinates on device...");
@@ -102,12 +102,12 @@ export default function SosStrandedDrawer({
         const lat = Number(pos.coords.latitude.toFixed(6));
         const lng = Number(pos.coords.longitude.toFixed(6));
         setCoords({ lat, lng });
-        setGpsStatus(`Locked: ${lat}, ${lng} (±${Math.round(pos.coords.accuracy)}m)`);
+        setGpsStatus(`Locked: ${lat}, ${lng} (Â±${Math.round(pos.coords.accuracy)}m)`);
         onNotify(`GPS locked locally: ${lat}, ${lng}`);
       },
       () => {
-        setGpsStatus("Location permission denied or weak signal — use landmark / street name.");
-        onNotify("GPS unavailable — you can still send SMS/WhatsApp alert");
+        setGpsStatus("Location permission denied or weak signal - use landmark / street name.");
+        onNotify("GPS unavailable - you can still send SMS/WhatsApp alert");
       },
       { enableHighAccuracy: true, timeout: 8000, maximumAge: 15000 }
     );
@@ -116,7 +116,7 @@ export default function SosStrandedDrawer({
   const buildBeaconText = () => {
     const mapPin = coords
       ? `https://maps.google.com/?q=${coords.lat},${coords.lng}`
-      : "[GPS not attached — reply or call me]";
+      : "[GPS not attached - reply or call me]";
     return [
       "SOS / STRANDED TRAVELER ALERT (CarbonIQ)",
       `Status: ${situation}`,

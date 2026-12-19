@@ -49,7 +49,7 @@ const VIEW_META: Record<FluentWorkspaceTabId, ViewMeta> = {
     pivots: [
       { label: "Research Ecosystem", anchor: "ciq-research-ecosystem-hub" },
       {
-        label: "Colab GPU ↗",
+        label: "Colab GPU â†—",
         href: "https://colab.research.google.com/github/Marzuq-sci/carboniq-ecocycle-benchmarks/blob/main/notebooks/CarbonIQ_Explorer.ipynb",
       },
       { label: "CSV Studio", tab: "csv" },
@@ -71,7 +71,7 @@ const VIEW_META: Record<FluentWorkspaceTabId, ViewMeta> = {
     accent: "#f97316",
     pivots: [
       { label: "CSV Studio", tab: "csv" },
-      { label: "EcoCycle ↗", href: "https://eco-cycle-app-iota.vercel.app/" },
+      { label: "EcoCycle â†—", href: "https://eco-cycle-app-iota.vercel.app/" },
       { label: "SDGs", tab: "mission" },
     ],
   },
@@ -140,7 +140,7 @@ export default function CarbonIQFluentBreadcrumb({
           CarbonIQ
         </button>
         <span className="ciq-fl-crumb-sep" aria-hidden="true">
-          ›
+          â€º
         </span>
         <span className="ciq-fl-crumb-current">
           <CarbonIQTabIcon id={key} size={15} />
@@ -195,7 +195,7 @@ export default function CarbonIQFluentBreadcrumb({
           className={online ? "ciq-fl-status-dot ciq-fl-online" : "ciq-fl-status-dot ciq-fl-offline"}
           title={online ? "Online · Live Sync Available" : "Offline-First Cache Active"}
         >
-          {online ? "● Live" : "○ Offline"}
+          {online ? "â— Live" : "â—‹ Offline"}
         </span>
       </div>
     </div>

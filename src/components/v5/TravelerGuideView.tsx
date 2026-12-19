@@ -19,7 +19,7 @@ const FINLAND_ARRIVAL_STEPS = [
     id: "reject-rail-shortcuts",
     label: "Never follow dark satellite walking shortcuts beside tracks or isolated parks",
     detail:
-      "Always verify night routes stay on lit main streets, stations, or bus/tram corridors—not unlit shortcuts.",
+      "Always verify night routes stay on lit main streets, stations, or bus/tram corridors-not unlit shortcuts.",
   },
   {
     id: "cold-and-112",
@@ -96,7 +96,7 @@ export default function TravelerGuideView({
         </h2>
         <p className={`mt-1.5 text-xs leading-relaxed sm:text-sm ${muted}`}>
           Built for solo travelers crossing time zones: pre-flight eSIM setup, real emergency lines,
-          HSL/VR transit, and cold-weather phone protection—all available offline.
+          HSL/VR transit, and cold-weather phone protection-all available offline.
         </p>
 
         <div className={`mt-4 rounded-2xl border p-4 space-y-3 ${inner}`}>

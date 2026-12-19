@@ -309,7 +309,7 @@ export default function QuantumCarbonOptimizer() {
         <div className="ciq-header-row" style={{ alignItems: "center" }}>
           <div>
             <div className="ciq-pills-row">
-              <span className="ciq-pill-gold">★ Tier-3 Quantum, 10k Global &amp; Neural Engine</span>
+              <span className="ciq-pill-gold">â˜… Tier-3 Quantum, 10k Global &amp; Neural Engine</span>
               <span className="ciq-pill-glass">8-Qubit QAOA + FQkit</span>
               <span className="ciq-pill-glass">30-Qubit SA vs. VCA</span>
               <span className="ciq-pill-glass">10,000-Unit Global QUBO</span>
@@ -441,7 +441,7 @@ export default function QuantumCarbonOptimizer() {
         </div>
 
         <div className="ciq-dual-notice" style={{ marginBottom: 14 }}>
-          <strong>Local Check vs. Remote CI &amp; Scale:</strong> Local builds/audits only verify your local workspace—remote GitHub Actions logs determine whether cloud CI passes. Exact statevectors ($2^n$) run for small registers (8-qubit QAOA + FQkit/OpenQASM export), while 30-qubit VPP, 10k–1M global units, and chunked Monte Carlo scale via annealing, neural annealing, and variance-reduced sampling.
+          <strong>Local Check vs. Remote CI &amp; Scale:</strong> Local builds/audits only verify your local workspace-remote GitHub Actions logs determine whether cloud CI passes. Exact statevectors ($2^n$) run for small registers (8-qubit QAOA + FQkit/OpenQASM export), while 30-qubit VPP, 10kâ€“1M global units, and chunked Monte Carlo scale via annealing, neural annealing, and variance-reduced sampling.
         </div>
 
         {activeTab === "ROUTING_QAOA" && (
@@ -489,7 +489,7 @@ export default function QuantumCarbonOptimizer() {
 
                 <div className="ciq-grid-3" style={{ marginBottom: 14 }}>
               <div className="ciq-tile">
-                <div className="ciq-kicker">Shortest GPS (Okponglo–Shiashie)</div>
+                <div className="ciq-kicker">Shortest GPS (Okpongloâ€“Shiashie)</div>
                 <div className="ciq-value-lg">{routing.gpsCost.toFixed(3)} cost · {routing.gpsDistanceKm.toFixed(1)} km</div>
                 <p className="ciq-note">Routes directly through peak stop-and-go PM2.5 / NOx idling corridors.</p>
               </div>
@@ -500,8 +500,8 @@ export default function QuantumCarbonOptimizer() {
                 </div>
                 <p className="ciq-note">
                   {lambda1 >= routing.lambdaCrit
-                    ? "Haatso–Achimota green bypass locked (-" + routing.costReductionPct.toFixed(2) + "% emission cost)."
-                    : "Below critical threshold (8.793) — vacuum collapse! Raise lambda_1 above 8.793."}
+                    ? "Haatsoâ€“Achimota green bypass locked (-" + routing.costReductionPct.toFixed(2) + "% emission cost)."
+                    : "Below critical threshold (8.793) - vacuum collapse! Raise lambda_1 above 8.793."}
                 </p>
               </div>
               <div className="ciq-tile">
@@ -627,7 +627,7 @@ export default function QuantumCarbonOptimizer() {
                     <li key={e.id}>
                       <span className="ciq-mono-id">q[{e.id}]</span>
                       <span>
-                        <strong>{e.label}</strong> — idling {routing.idlingIndex[idx].toFixed(2)}x, PM2.5 {e.pm25UgM3} ug/m3,{" "}
+                        <strong>{e.label}</strong> - idling {routing.idlingIndex[idx].toFixed(2)}x, PM2.5 {e.pm25UgM3} ug/m3,{" "}
                         <strong>W = {routing.edgeWeights[idx].toFixed(2)}</strong>
                       </span>
                     </li>
@@ -783,7 +783,7 @@ export default function QuantumCarbonOptimizer() {
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
               <div>
                 <div className="ciq-kicker" style={{ color: "var(--ciq-accent, #2dd4bf)" }}>
-                  ★ 1-Click Tab 3 Practical Scenarios (Auto-Fills Live Sliders)
+                  â˜… 1-Click Tab 3 Practical Scenarios (Auto-Fills Live Sliders)
                 </div>
                 <p className="ciq-note" style={{ marginTop: 3 }}>
                   Click any real-world scenario to auto-fill the Monte Carlo sliders below and switch to the matching engine immediately.
@@ -880,7 +880,7 @@ export default function QuantumCarbonOptimizer() {
                       P5: {gamaMc.p05Pct.toFixed(1)}% · P50: {gamaMc.p50Pct.toFixed(1)}% · P95: {gamaMc.p95Pct.toFixed(1)}%
                     </div>
                     <p className="ciq-note">
-                      Haatso–Achimota green bypass optimal in {gamaMc.bypassWinRatePct.toFixed(1)}% of noisy frames.
+                      Haatsoâ€“Achimota green bypass optimal in {gamaMc.bypassWinRatePct.toFixed(1)}% of noisy frames.
                     </p>
                   </div>
                   <div className="ciq-tile">
@@ -889,7 +889,7 @@ export default function QuantumCarbonOptimizer() {
                       {mcBmeCal ? "BME280/SHT31 Calibrated" : "Raw Optical Bias " + gamaMc.avgRhBiasFactor.toFixed(2) + "x"}
                     </div>
                     <p className="ciq-note">
-                      Corrects PMS5003 hygroscopic particle over-reporting in 75–90% coastal humidity.
+                      Corrects PMS5003 hygroscopic particle over-reporting in 75â€“90% coastal humidity.
                     </p>
                   </div>
                 </div>
@@ -967,7 +967,7 @@ export default function QuantumCarbonOptimizer() {
                 <div className="ciq-grid-2" style={{ marginBottom: 14 }}>
                   <div className="ciq-tile">
                     <div className="ciq-kicker" style={{ color: "var(--ciq-accent, #2dd4bf)" }}>
-                      Eq. (10) — O(N^-1/2) Running Mean &amp; 95% CI Envelope
+                      Eq. (10) - O(N^-1/2) Running Mean &amp; 95% CI Envelope
                     </div>
                     <svg viewBox="0 0 420 185" width="100%" role="img" aria-label="Monte Carlo convergence curve showing running mean emission savings and 95 percent confidence bounds">
                       <line x1="34" y1="145" x2="390" y2="145" stroke="#94A3B8" strokeWidth="1" />
@@ -1023,7 +1023,7 @@ export default function QuantumCarbonOptimizer() {
 
                 <div className="ciq-tile ciq-tile-cbam">
                   <div className="ciq-kicker" style={{ color: "var(--ciq-accent, #2dd4bf)" }}>
-                    Eq. (8) — Companion First-Order Lagrange Phase Transition (lambda_1,crit = 8.793)
+                    Eq. (8) - Companion First-Order Lagrange Phase Transition (lambda_1,crit = 8.793)
                   </div>
                   <div className="ciq-grid-3" style={{ marginTop: 8 }}>
                     {lambdaSweep.filter((pt) => [3, 8.75, 8.85, 15, 40, 150].includes(pt.lambda1)).map((pt) => (
@@ -1145,7 +1145,7 @@ export default function QuantumCarbonOptimizer() {
                       EUR {mrvRisk.meanValueEur.toFixed(2)} / wk
                     </div>
                     <p className="ciq-note">
-                      P10–P90 Band: EUR {mrvRisk.p10ValueEur.toFixed(2)} to EUR {mrvRisk.p90ValueEur.toFixed(2)} (18% price vol).
+                      P10â€“P90 Band: EUR {mrvRisk.p10ValueEur.toFixed(2)} to EUR {mrvRisk.p90ValueEur.toFixed(2)} (18% price vol).
                     </p>
                   </div>
                   <div className="ciq-tile">
@@ -1272,9 +1272,9 @@ export default function QuantumCarbonOptimizer() {
                   value={vnaMode}
                   onChange={(e) => setVnaMode(e.target.value as VnaMode)}
                 >
-                  <option value="VCA">VCA — Variational Classical Annealing (Thermal T(t))</option>
-                  <option value="VQA">VQA — Variational Quantum Annealing (Transverse Field Gamma(t))</option>
-                  <option value="RVQA">RVQA — Regularized VQA (Hybrid Thermal + Quantum Tunneling)</option>
+                  <option value="VCA">VCA - Variational Classical Annealing (Thermal T(t))</option>
+                  <option value="VQA">VQA - Variational Quantum Annealing (Transverse Field Gamma(t))</option>
+                  <option value="RVQA">RVQA - Regularized VQA (Hybrid Thermal + Quantum Tunneling)</option>
                 </select>
               </div>
 
@@ -1552,14 +1552,14 @@ export default function QuantumCarbonOptimizer() {
                         {reg.active}/{reg.capacity}
                       </span>
                       <span>
-                        <strong>{reg.name}</strong> ({reg.hub}) — {reg.abatedTonnes.toFixed(0)} tCO2e
+                        <strong>{reg.name}</strong> ({reg.hub}) - {reg.abatedTonnes.toFixed(0)} tCO2e
                       </span>
                     </li>
                   ))}
                 </ul>
 
             <div className="ciq-dual-notice" style={{ marginTop: 14 }}>
-              <strong>Global Calculation + Google Maps + Plugin Sync Note:</strong> This tab performs a <strong>planetary/global 10,000-unit optimization</strong> (scaling Greater Accra's routing + idling + VPP model globally). Live road telemetry can pull <strong>Google Maps</strong> routes/traffic in connected builds—and whenever you add native maps, GPS, or MoMo plugins in Capacitor, run <code>npm run build &amp;&amp; npx cap sync android</code> to rebuild the native plugin bridge. Researcher 10,000-unit batch passes remaining: <strong>{researcherPassesRemaining}</strong>.
+              <strong>Global Calculation + Google Maps + Plugin Sync Note:</strong> This tab performs a <strong>planetary/global 10,000-unit optimization</strong> (scaling Greater Accra's routing + idling + VPP model globally). Live road telemetry can pull <strong>Google Maps</strong> routes/traffic in connected builds-and whenever you add native maps, GPS, or MoMo plugins in Capacitor, run <code>npm run build &amp;&amp; npx cap sync android</code> to rebuild the native plugin bridge. Researcher 10,000-unit batch passes remaining: <strong>{researcherPassesRemaining}</strong>.
             </div>
 
             <MomoCheckoutFulfillment

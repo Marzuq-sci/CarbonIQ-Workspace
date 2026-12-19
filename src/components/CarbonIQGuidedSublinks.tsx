@@ -22,19 +22,19 @@ const VIEW_GUIDES: Record<FluentWorkspaceTabId, ViewGuide> = {
       "CarbonIQ connects daily clean-air commuting, circular waste recovery, EU/UK carbon border compliance, and climate optimization in one offline-ready workspace.",
     links: [
       { label: "See 3D Earth Globe", hint: "Explore Accra & global corridors", tab: "map" },
-      { label: "Scan Waste in EcoCycle ↗", hint: "Open our live AI waste & scrap app", href: "https://eco-cycle-app-iota.vercel.app/scan" },
-      { label: "EU CBAM Explained ↗", hint: "Official European Commission verification guide", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en" },
-      { label: "Standalone Research Lab ↗", hint: "Monte Carlo, PT-MCMC & QUBO portal", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
+      { label: "Scan Waste in EcoCycle â†—", hint: "Open our live AI waste & scrap app", href: "https://eco-cycle-app-iota.vercel.app/scan" },
+      { label: "EU CBAM Explained â†—", hint: "Official European Commission verification guide", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en" },
+      { label: "Standalone Research Lab â†—", hint: "Monte Carlo, PT-MCMC & QUBO portal", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
     ],
   },
   map: {
     summary:
       "Visualize urban PM2.5 exposure corridors, electric transit bypasses, and international export links on an interactive 3D WGS84 globe.",
     links: [
-      { label: "Why PM2.5 Matters (WHO) ↗", hint: "Official WHO Global Air Quality Guidelines", href: "https://www.who.int/publications/i/item/9789240034228" },
-      { label: "AirQo Africa Sensors ↗", hint: "Open hyperlocal PM2.5 network in Accra", href: "https://airqo.net/" },
+      { label: "Why PM2.5 Matters (WHO) â†—", hint: "Official WHO Global Air Quality Guidelines", href: "https://www.who.int/publications/i/item/9789240034228" },
+      { label: "AirQo Africa Sensors â†—", hint: "Open hyperlocal PM2.5 network in Accra", href: "https://airqo.net/" },
       { label: "Compare 4-Model Weather", hint: "Check coastal humidity & wind drift", tab: "weather" },
-      { label: "Open EcoCycle App ↗", hint: "Jump to waste pickup & scrap hub mapping", href: "https://eco-cycle-app-iota.vercel.app/" },
+      { label: "Open EcoCycle App â†—", hint: "Jump to waste pickup & scrap hub mapping", href: "https://eco-cycle-app-iota.vercel.app/" },
     ],
   },
   csv: {
@@ -42,46 +42,46 @@ const VIEW_GUIDES: Record<FluentWorkspaceTabId, ViewGuide> = {
       "Upload or test fleet, energy, and scrap CSV logs 100% locally in your browser to audit CO2e totals without sending private data to third-party servers.",
     links: [
       { label: "Open CBAM Ledger", hint: "Map audited totals to EU/UK border rules", tab: "corridors" },
-      { label: "EU CBAM Verification ↗", hint: "Accredited verifier methodology & timeline", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en" },
-      { label: "Sample Benchmark CSVs ↗", hint: "Download starter_small/medium/large datasets", href: "https://github.com/Marzuq-sci/carboniq-ecocycle-benchmarks" },
+      { label: "EU CBAM Verification â†—", hint: "Accredited verifier methodology & timeline", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en" },
+      { label: "Sample Benchmark CSVs â†—", hint: "Download starter_small/medium/large datasets", href: "https://github.com/Marzuq-sci/carboniq-ecocycle-benchmarks" },
     ],
   },
   lab: {
     summary:
-      "Run offline Monte Carlo sensor calibration, 8-qubit Greater Accra routing QUBO, and 30-qubit VPP peak-shaving benchmarks—or export to Python/QPU tools.",
+      "Run offline Monte Carlo sensor calibration, 8-qubit Greater Accra routing QUBO, and 30-qubit VPP peak-shaving benchmarks-or export to Python/QPU tools.",
     links: [
-      { label: "CarbonIQ-Research App ↗", hint: "Dedicated standalone scientific workbench", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
-      { label: "Run on Colab T4 GPU ↗", hint: "1-click notebook for heavy ensembles", href: "https://colab.research.google.com/github/Marzuq-sci/carboniq-ecocycle-benchmarks/blob/main/notebooks/CarbonIQ_Explorer.ipynb" },
-      { label: "Jump to Research APIs ↓", hint: "PyMC, NumPyro, FQkit, Qiskit, Open-Meteo", anchor: "ciq-research-ecosystem-hub" },
-      { label: "WHO PM2.5 Reference ↗", hint: "Health baseline behind GAMA bypass math", href: "https://www.who.int/publications/i/item/9789240034228" },
+      { label: "CarbonIQ-Research App â†—", hint: "Dedicated standalone scientific workbench", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
+      { label: "Run on Colab T4 GPU â†—", hint: "1-click notebook for heavy ensembles", href: "https://colab.research.google.com/github/Marzuq-sci/carboniq-ecocycle-benchmarks/blob/main/notebooks/CarbonIQ_Explorer.ipynb" },
+      { label: "Jump to Research APIs â†“", hint: "PyMC, NumPyro, FQkit, Qiskit, Open-Meteo", anchor: "ciq-research-ecosystem-hub" },
+      { label: "WHO PM2.5 Reference â†—", hint: "Health baseline behind GAMA bypass math", href: "https://www.who.int/publications/i/item/9789240034228" },
     ],
   },
   weather: {
     summary:
-      "Cross-check ECMWF, GFS, and ICON weather forecasts alongside Accra coastal relative humidity (75–90% RH) that skews low-cost optical air sensors.",
+      "Cross-check ECMWF, GFS, and ICON weather forecasts alongside Accra coastal relative humidity (75â€“90% RH) that skews low-cost optical air sensors.",
     links: [
-      { label: "Open-Meteo ERA5 API ↗", hint: "Open meteorological & reanalysis models", href: "https://open-meteo.com/" },
-      { label: "Copernicus CAMS ↗", hint: "EU global CO2, CH4 & dust aerosol forecasts", href: "https://atmosphere.copernicus.eu/" },
+      { label: "Open-Meteo ERA5 API â†—", hint: "Open meteorological & reanalysis models", href: "https://open-meteo.com/" },
+      { label: "Copernicus CAMS â†—", hint: "EU global CO2, CH4 & dust aerosol forecasts", href: "https://atmosphere.copernicus.eu/" },
       { label: "Calibrate Drift in Lab", hint: "Test BME280 vs. raw PMS5003 in Monte Carlo", tab: "lab" },
     ],
   },
   corridors: {
     summary:
-      "Track cross-border secondary metals and clean transit under EU CBAM, UK CBAM, and Ghana EPA rules—keeping operational provenance clear for verifiers.",
+      "Track cross-border secondary metals and clean transit under EU CBAM, UK CBAM, and Ghana EPA rules-keeping operational provenance clear for verifiers.",
     links: [
-      { label: "Official EU CBAM Registry ↗", hint: "European Commission declarant & O3CI portal", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-registry_en" },
-      { label: "Regulation (EU) 2023/956 ↗", hint: "Primary EUR-Lex CBAM statutory text", href: "https://eur-lex.europa.eu/eli/reg/2023/956/oj" },
-      { label: "EU ESPR / DPP (2024/1781) ↗", hint: "Digital Product Passport legal framework", href: "https://eur-lex.europa.eu/eli/reg/2024/1781/oj" },
-      { label: "EcoCycle Hub Weighbridge ↗", hint: "Two-stage scrap provenance dashboard", href: "https://eco-cycle-app-iota.vercel.app/dashboard" },
+      { label: "Official EU CBAM Registry â†—", hint: "European Commission declarant & O3CI portal", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-registry_en" },
+      { label: "Regulation (EU) 2023/956 â†—", hint: "Primary EUR-Lex CBAM statutory text", href: "https://eur-lex.europa.eu/eli/reg/2023/956/oj" },
+      { label: "EU ESPR / DPP (2024/1781) â†—", hint: "Digital Product Passport legal framework", href: "https://eur-lex.europa.eu/eli/reg/2024/1781/oj" },
+      { label: "EcoCycle Hub Weighbridge â†—", hint: "Two-stage scrap provenance dashboard", href: "https://eco-cycle-app-iota.vercel.app/dashboard" },
     ],
   },
   mission: {
     summary:
       "See how hyperlocal air monitoring, clean electric trotros, and circular waste recovery deliver measurable progress on UN Sustainable Development Goals.",
     links: [
-      { label: "UN 17 SDGs (Goals 11–13) ↗", hint: "Sustainable Cities, Circularity & Climate Action", href: "https://sdgs.un.org/goals" },
+      { label: "UN 17 SDGs (Goals 11â€“13) â†—", hint: "Sustainable Cities, Circularity & Climate Action", href: "https://sdgs.un.org/goals" },
       { label: "Ghana Climate Directory", hint: "EcoCycle, UpCycle Ghana, AkoFresh & 15+ peers", tab: "home" },
-      { label: "CarbonIQ-Research ↗", hint: "Open-science methodology & MIT code", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
+      { label: "CarbonIQ-Research â†—", hint: "Open-science methodology & MIT code", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
     ],
   },
 };
@@ -100,10 +100,10 @@ const ROLE_CARDS: {
     plainPitch:
       "Find cleaner low-PM2.5 routes, connect to electric trotros (SmartTransyt), and turn sorted plastics, metals, or food scraps into verified value.",
     sublinks: [
-      { label: "3D Earth & Accra Map →", hint: "Open interactive map", tab: "map" },
-      { label: "Scan Recyclables (EcoCycle) ↗", hint: "AI waste scanner", href: "https://eco-cycle-app-iota.vercel.app/scan" },
-      { label: "18 Ghana Green Partners ↓", hint: "AkoFresh, UpCycle Ghana, Kofa, Coliba", anchor: "ciq-ecosystem-hub" },
-      { label: "WHO Clean-Air Guide ↗", hint: "Why PM2.5 exposure matters", href: "https://www.who.int/publications/i/item/9789240034228" },
+      { label: "3D Earth & Accra Map â†’", hint: "Open interactive map", tab: "map" },
+      { label: "Scan Recyclables (EcoCycle) â†—", hint: "AI waste scanner", href: "https://eco-cycle-app-iota.vercel.app/scan" },
+      { label: "18 Ghana Green Partners â†“", hint: "AkoFresh, UpCycle Ghana, Kofa, Coliba", anchor: "ciq-ecosystem-hub" },
+      { label: "WHO Clean-Air Guide â†—", hint: "Why PM2.5 exposure matters", href: "https://www.who.int/publications/i/item/9789240034228" },
     ],
   },
   {
@@ -113,10 +113,10 @@ const ROLE_CARDS: {
     plainPitch:
       "Prepare offline-first emissions CSV audits and secondary aluminium/steel provenance logs aligned with EU CBAM (2023/956) and Digital Product Passports.",
     sublinks: [
-      { label: "CSV Audit Studio →", hint: "Run client-side CO2e checks", tab: "csv" },
-      { label: "CBAM & Corridors Ledger →", hint: "Inspect EU / UK / Ghana lanes", tab: "corridors" },
-      { label: "EU CBAM Registry Portal ↗", hint: "Official EC guidance for non-EU operators", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-registry_en" },
-      { label: "EU CBAM Law (EUR-Lex) ↗", hint: "Regulation (EU) 2023/956", href: "https://eur-lex.europa.eu/eli/reg/2023/956/oj" },
+      { label: "CSV Audit Studio â†’", hint: "Run client-side CO2e checks", tab: "csv" },
+      { label: "CBAM & Corridors Ledger â†’", hint: "Inspect EU / UK / Ghana lanes", tab: "corridors" },
+      { label: "EU CBAM Registry Portal â†—", hint: "Official EC guidance for non-EU operators", href: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-registry_en" },
+      { label: "EU CBAM Law (EUR-Lex) â†—", hint: "Regulation (EU) 2023/956", href: "https://eur-lex.europa.eu/eli/reg/2023/956/oj" },
     ],
   },
   {
@@ -124,12 +124,12 @@ const ROLE_CARDS: {
     audience: "Climate Scientists & Optimization Researchers",
     accent: "#a855f7",
     plainPitch:
-      "Stress-test coastal PM2.5 sensor drift with Antithetic Monte Carlo, solve 8–30 qubit QUBO/VNA benchmarks offline, and export to OpenQASM, FQkit, or Colab.",
+      "Stress-test coastal PM2.5 sensor drift with Antithetic Monte Carlo, solve 8â€“30 qubit QUBO/VNA benchmarks offline, and export to OpenQASM, FQkit, or Colab.",
     sublinks: [
-      { label: "Open Research Lab →", hint: "QUBO, Monte Carlo & SLCP tools", tab: "lab" },
-      { label: "CarbonIQ-Research Portal ↗", hint: "Standalone scientific subdomain", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
-      { label: "4-Model Weather Engine →", hint: "ECMWF, GFS & ICON comparison", tab: "weather" },
-      { label: "UN SDGs Alignment →", hint: "Goals 11, 12 & 13 policy context", tab: "mission" },
+      { label: "Open Research Lab â†’", hint: "QUBO, Monte Carlo & SLCP tools", tab: "lab" },
+      { label: "CarbonIQ-Research Portal â†—", hint: "Standalone scientific subdomain", href: "https://marzuq-sci.github.io/CarbonIQ-Research/" },
+      { label: "4-Model Weather Engine â†’", hint: "ECMWF, GFS & ICON comparison", tab: "weather" },
+      { label: "UN SDGs Alignment â†’", hint: "Goals 11, 12 & 13 policy context", tab: "mission" },
     ],
   },
 ];
@@ -204,7 +204,7 @@ export default function CarbonIQGuidedSublinks({
               className="ciq-sublink-toggle"
               aria-expanded={expandedHomeGuide}
             >
-              {expandedHomeGuide ? "Hide Quick Guide ▴" : "New Here? Show Guide ▾"}
+              {expandedHomeGuide ? "Hide Quick Guide â–´" : "New Here? Show Guide â–¾"}
             </button>
           )}
         </div>

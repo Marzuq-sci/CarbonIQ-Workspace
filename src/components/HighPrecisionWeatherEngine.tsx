@@ -72,9 +72,9 @@ const MODEL_SPECS: Array<{
   resolution: string;
 }> = [
   { id: "ecmwf_ifs", label: "ECMWF IFS HRES", kind: "Physics NWP", resolution: "9 km" },
-  { id: "ecmwf_aifs025_single", label: "ECMWF AIFS", kind: "AI Model", resolution: "0.25° AI" },
+  { id: "ecmwf_aifs025_single", label: "ECMWF AIFS", kind: "AI Model", resolution: "0.25Â° AI" },
   { id: "gfs_seamless", label: "NOAA GFS", kind: "Physics NWP", resolution: "Global" },
-  { id: "icon_seamless", label: "DWD ICON", kind: "Physics NWP", resolution: "2–11 km" },
+  { id: "icon_seamless", label: "DWD ICON", kind: "Physics NWP", resolution: "2â€“11 km" },
 ];
 
 function numOrNull(v: unknown): number | null {
@@ -102,7 +102,7 @@ function quantileOf(sorted: number[], q: number): number | null {
 }
 
 function fmt(val: number | null, digits = 1, unit = ""): string {
-  if (val === null || !Number.isFinite(val)) return "—";
+  if (val === null || !Number.isFinite(val)) return "-";
   return `${val.toFixed(digits)}${unit ? ` ${unit}` : ""}`;
 }
 
@@ -292,8 +292,8 @@ export default function HighPrecisionWeatherEngine() {
 
       const bestSolarWindow =
         bestSolarVal > 120 && bestSolarHour
-          ? `${bestSolarHour} GMT (${Math.round(bestSolarVal)} W/m² peak)`
-          : "Low-irradiance window (<120 W/m²)";
+          ? `${bestSolarHour} GMT (${Math.round(bestSolarVal)} W/mÂ² peak)`
+          : "Low-irradiance window (<120 W/mÂ²)";
 
       const nextSnap: WeatherSnapshot = {
         placeName,
@@ -427,9 +427,9 @@ export default function HighPrecisionWeatherEngine() {
 
   const hygroscopicMsg =
     rh !== null && rh >= 75
-      ? `High RH (${rh.toFixed(0)}%) — apply coastal hygroscopic correction to optical PM2.5 sensors.`
+      ? `High RH (${rh.toFixed(0)}%) - apply coastal hygroscopic correction to optical PM2.5 sensors.`
       : rh !== null
-      ? `RH ${rh.toFixed(0)}% — low hygroscopic bias on optical particulate nodes.`
+      ? `RH ${rh.toFixed(0)}% - low hygroscopic bias on optical particulate nodes.`
       : "Awaiting humidity telemetry.";
 
   const stormState =
@@ -463,7 +463,7 @@ export default function HighPrecisionWeatherEngine() {
               {t.wxKicker}
             </div>
             <h2 className="mt-1 text-lg font-bold">
-              {t.wxTitle} — {snap?.placeName || coords.placeName}
+              {t.wxTitle} - {snap?.placeName || coords.placeName}
             </h2>
             <p
               style={{ color: "var(--ciq-muted, #57534e)" }}
@@ -488,7 +488,7 @@ export default function HighPrecisionWeatherEngine() {
               {loading
                 ? t.wxSyncing
                 : snap?.source === "LIVE_SUPER_ENSEMBLE"
-                ? `4-MODEL LIVE · ${snap.confidencePct ?? "—"}% ${t.wxConfidence}`
+                ? `4-MODEL LIVE · ${snap.confidencePct ?? "-"}% ${t.wxConfidence}`
                 : snap?.source === "LIVE_SINGLE_FALLBACK"
                 ? "LIVE BEST-MATCH"
                 : t.wxOffline}
@@ -516,15 +516,15 @@ export default function HighPrecisionWeatherEngine() {
           {[
             {
               label: t.wxConsensusTemp,
-              val: fmt(snap?.consensusTempC ?? null, 1, "°C"),
+              val: fmt(snap?.consensusTempC ?? null, 1, "Â°C"),
               sub:
                 snap?.tempSpreadC !== null && snap?.tempSpreadC !== undefined
-                  ? `±${snap.tempSpreadC.toFixed(2)}°C σ`
+                  ? `Â±${snap.tempSpreadC.toFixed(2)}Â°C Ïƒ`
                   : "4-model mean",
             },
             {
               label: "RH / Dew Point",
-              val: `${fmt(snap?.humidityPct ?? null, 0, "%")} / ${fmt(snap?.dewPointC ?? null, 1, "°C")}`,
+              val: `${fmt(snap?.humidityPct ?? null, 0, "%")} / ${fmt(snap?.dewPointC ?? null, 1, "Â°C")}`,
               sub: "PM2.5 drift check",
             },
             {
@@ -534,7 +534,7 @@ export default function HighPrecisionWeatherEngine() {
             },
             {
               label: "Solar GHI",
-              val: fmt(snap?.solarWm2 ?? null, 0, "W/m²"),
+              val: fmt(snap?.solarWm2 ?? null, 0, "W/mÂ²"),
               sub: `Cloud ${fmt(snap?.cloudPct ?? null, 0, "%")}`,
             },
             {
@@ -543,9 +543,9 @@ export default function HighPrecisionWeatherEngine() {
               sub: fmt(snap?.pressureHpa ?? null, 0, "hPa"),
             },
             {
-              label: "Ensemble P10–P90",
+              label: "Ensemble P10â€“P90",
               val: snap?.ensemble
-                ? `${fmt(snap.ensemble.tempP10, 1)}–${fmt(snap.ensemble.tempP90, 1, "°C")}`
+                ? `${fmt(snap.ensemble.tempP10, 1)}â€“${fmt(snap.ensemble.tempP90, 1, "Â°C")}`
                 : "Syncing...",
               sub:
                 snap?.ensemble?.rainMemberPct !== null && snap?.ensemble?.rainMemberPct !== undefined
@@ -646,7 +646,7 @@ export default function HighPrecisionWeatherEngine() {
                     </span>
                   </div>
                   <div className="mt-1.5 flex justify-between font-mono text-[11px]">
-                    <span>{fmt(m.tempC, 1, "°C")}</span>
+                    <span>{fmt(m.tempC, 1, "Â°C")}</span>
                     <span>{fmt(m.precipMm, 1, "mm")}</span>
                     <span>{fmt(m.windKmh, 0, "km/h")}</span>
                   </div>
@@ -672,7 +672,7 @@ export default function HighPrecisionWeatherEngine() {
                     className="rounded border p-2 text-center font-mono text-[11px]"
                   >
                     <div style={{ color: "var(--ciq-muted, #57534e)" }}>{h.timeIso.slice(11, 16)}</div>
-                    <div className="mt-0.5 font-bold">{fmt(h.tempMean, 1, "°")}</div>
+                    <div className="mt-0.5 font-bold">{fmt(h.tempMean, 1, "Â°")}</div>
                     <div className="text-[10px] opacity-80">{fmt(h.precipMean, 1, "mm")}</div>
                   </div>
                 ))}
@@ -692,7 +692,7 @@ export default function HighPrecisionWeatherEngine() {
                   >
                     <span className="font-bold">{d.date}</span>
                     <span>
-                      {fmt(d.tempMin, 0, "°")} / {fmt(d.tempMax, 0, "°C")}
+                      {fmt(d.tempMin, 0, "Â°")} / {fmt(d.tempMax, 0, "Â°C")}
                     </span>
                     <span>{fmt(d.precipSum, 1, "mm")}</span>
                     <span>{fmt(d.precipProbMax, 0, "%")} rain</span>

@@ -47,7 +47,7 @@ export default function NotFound() {
           CarbonIQ Route Recovery
         </div>
         <h1 style={{ fontSize: 22, fontWeight: 700, margin: "8px 0" }}>
-          Page Not Found — Return to Workspace
+          Page Not Found - Return to Workspace
         </h1>
         <p style={{ fontSize: 13, color: "var(--ciq-muted, #57534e)", margin: "0 0 18px" }}>
           This static route does not exist. All CarbonIQ modules load from the main workspace.

@@ -255,7 +255,7 @@ function generateOpenQasm3(bench: SolverBenchmark, gamma = 0.72, beta = 0.39): s
   const lines = [
     "OPENQASM 3.0;",
     'include "stdgates.inc";',
-    `// CarbonIQ Researcher Pro — Auto-Compiled p=1 QAOA Circuit (n=${bench.n} qubits)`,
+    `// CarbonIQ Researcher Pro - Auto-Compiled p=1 QAOA Circuit (n=${bench.n} qubits)`,
     `// Exact Ground State: |${bench.exactBestBitstring}> (E* = ${bench.exactBestEnergy.toFixed(4)})`,
     `qubit[${bench.n}] q;`,
     `bit[${bench.n}] c;`,
@@ -284,7 +284,7 @@ function generateOpenQasm3(bench: SolverBenchmark, gamma = 0.72, beta = 0.39): s
 }
 
 function generatePythonBenchmark(Q: number[][], bench: SolverBenchmark): string {
-  return `"""CarbonIQ Researcher Pro — Reproducible QUBO / Ising Benchmark Script."""
+  return `"""CarbonIQ Researcher Pro - Reproducible QUBO / Ising Benchmark Script."""
 import numpy as np
 
 Q = np.array(${JSON.stringify(Q)}, dtype=float)
@@ -436,7 +436,7 @@ export default function QuantumResearcherProPanel() {
             </h2>
             <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-1 text-xs leading-relaxed">
               Paste your own symmetric QUBO matrix (JSON or CSV) to run exact enumeration ($n \le 12$), Greedy, and
-              Simulated Annealing side-by-side—then export hardware-ready OpenQASM 3.0, BQM JSON, reproducible Python,
+              Simulated Annealing side-by-side-then export hardware-ready OpenQASM 3.0, BQM JSON, reproducible Python,
               and LaTeX tables.
             </p>
           </div>
@@ -447,7 +447,7 @@ export default function QuantumResearcherProPanel() {
           >
             <div className="font-extrabold">Climate Scientist Pro Pass</div>
             <div className="mt-0.5 font-mono text-sm font-extrabold" style={{ color: "var(--ciq-accent, #0f766e)" }}>
-              $29 / mo · €27 · ₵450
+              $29 / mo · EUR 27 · GHS 450
             </div>
             <div style={{ color: "var(--ciq-muted, #475569)" }} className="text-[11px]">
               SLCP/VPP/CH4 QUBO exports · 10k-node climate scripts · LaTeX tables
@@ -518,7 +518,7 @@ export default function QuantumResearcherProPanel() {
                         E* = {bench.exactBestEnergy.toFixed(3)}
                       </div>
                       <div suppressHydrationWarning className="mt-0.5 font-mono text-[10px] opacity-80">
-                        |{bench.exactBestBitstring}⟩ · <span suppressHydrationWarning>{bench.exactMs.toFixed(2)}</span>ms
+                        |{bench.exactBestBitstring}âŸ© · <span suppressHydrationWarning>{bench.exactMs.toFixed(2)}</span>ms
                       </div>
                     </div>
 
@@ -544,7 +544,7 @@ export default function QuantumResearcherProPanel() {
                         E = {bench.greedyEnergy.toFixed(3)}
                       </div>
                       <div className="mt-0.5 font-mono text-[10px] opacity-80">
-                        |{bench.greedyBitstring}⟩
+                        |{bench.greedyBitstring}âŸ©
                       </div>
                     </div>
                   </div>

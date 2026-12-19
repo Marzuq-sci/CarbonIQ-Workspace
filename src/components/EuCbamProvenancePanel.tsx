@@ -26,14 +26,14 @@ interface ChainBatch {
 }
 
 const FOREIGN_CARBON_SCHEMES = [
-  { id: "none", label: "None / Unpriced Origin (€0/t)", eurPerT: 0 },
-  { id: "cn_ets", label: "China National ETS — Steel/Alum/Cement (~€11.50/t)", eurPerT: 11.5 },
-  { id: "za_tax", label: "South Africa Carbon Tax (~€10.20/t)", eurPerT: 10.2 },
-  { id: "jp_gx", label: "Japan GX-ETS Qualifying Rate (~€8.40/t)", eurPerT: 8.4 },
-  { id: "in_ccts", label: "India Carbon Credit Trading Scheme — CCTS (~€6.50/t)", eurPerT: 6.5 },
-  { id: "tr_ets", label: "Türkiye ETS 2026-27 Pilot (100% free alloc. €0/t)", eurPerT: 0 },
-  { id: "tw_fee", label: "Taiwan Carbon Fee (~€8.80/t)", eurPerT: 8.8 },
-  { id: "ch_ets", label: "Swiss ETS — CHETS (Linked / Exempt ~€68.00/t)", eurPerT: 68.0 },
+  { id: "none", label: "None / Unpriced Origin (EUR 0/t)", eurPerT: 0 },
+  { id: "cn_ets", label: "China National ETS - Steel/Alum/Cement (~EUR 11.50/t)", eurPerT: 11.5 },
+  { id: "za_tax", label: "South Africa Carbon Tax (~EUR 10.20/t)", eurPerT: 10.2 },
+  { id: "jp_gx", label: "Japan GX-ETS Qualifying Rate (~EUR 8.40/t)", eurPerT: 8.4 },
+  { id: "in_ccts", label: "India Carbon Credit Trading Scheme - CCTS (~EUR 6.50/t)", eurPerT: 6.5 },
+  { id: "tr_ets", label: "Turkiye ETS 2026-27 Pilot (100% free alloc. EUR 0/t)", eurPerT: 0 },
+  { id: "tw_fee", label: "Taiwan Carbon Fee (~EUR 8.80/t)", eurPerT: 8.8 },
+  { id: "ch_ets", label: "Swiss ETS - CHETS (Linked / Exempt ~EUR 68.00/t)", eurPerT: 68.0 },
 ];
 
 const CBAM_STORAGE_KEY = "ciq_cbam_workbench_v2";
@@ -50,7 +50,7 @@ const CN_PRESETS = [
   },
   {
     cnCode: "7207 11 14",
-    label: "Recycled Steel Billet — EAF (CN 7207 11 14)",
+    label: "Recycled Steel Billet - EAF (CN 7207 11 14)",
     isCbamMetal: true,
     route: "Electric Arc Furnace (100% Scrap)",
     defaultSee: 2.55,
@@ -293,7 +293,7 @@ export default function EuCbamProvenancePanel() {
     return true;
   });
 
-  const currencySymbol = regime === "EU_2026" ? "€" : "£";
+  const currencySymbol = regime === "EU_2026" ? "EUR " : "GBP ";
 
   const exportPreAuditJson = () => {
     const payload = {
@@ -476,12 +476,12 @@ export default function EuCbamProvenancePanel() {
           className="rounded-xl border p-3.5"
         >
           <div style={{ color: "var(--ciq-muted, #475569)" }} className="text-[10px] font-bold uppercase">
-            {regime === "EU_2026" ? "EU 50-Tonne Mass Threshold" : "UK £50,000 Value Threshold"}
+            {regime === "EU_2026" ? "EU 50-Tonne Mass Threshold" : "UK GBP 50,000 Value Threshold"}
           </div>
           <div className="mt-1 font-mono text-base font-extrabold">
             {regime === "EU_2026"
               ? `${summary.totalCbamTonnes.toFixed(2)} t / 50 t`
-              : `£${summary.totalCbamValueGbp.toLocaleString()} / £50,000`}
+              : `GBP ${summary.totalCbamValueGbp.toLocaleString()} / GBP 50,000`}
           </div>
           <div
             style={{
@@ -493,7 +493,7 @@ export default function EuCbamProvenancePanel() {
             className="mt-0.5 text-[11px] font-bold"
           >
             {(regime === "EU_2026" ? summary.euThresholdExceeded : summary.ukThresholdExceeded)
-              ? "In-Scope — Declaration Required"
+              ? "In-Scope - Declaration Required"
               : "Below Threshold (Monitor Rolling Total)"}
           </div>
         </div>
@@ -557,7 +557,7 @@ export default function EuCbamProvenancePanel() {
       >
         {regime === "EU_2026" ? (
           <label className="flex flex-wrap items-center gap-2 text-xs font-bold">
-            <span>EU ETS Certificate Rate (€/tCO2e):</span>
+            <span>EU ETS Certificate Rate (EUR /tCO2e):</span>
             <input
               type="range"
               min={45}
@@ -567,15 +567,15 @@ export default function EuCbamProvenancePanel() {
               onChange={(e) => setEuEtsPriceEur(Number(e.target.value))}
               className="w-32 accent-teal-600"
             />
-            <span className="font-mono">€{euEtsPriceEur}/t</span>
+            <span className="font-mono">EUR {euEtsPriceEur}/t</span>
             <span style={{ color: "var(--ciq-muted, #475569)" }} className="text-[11px] font-normal">
-              (Q3 2026 €82.32/t · Norway/Iceland join 1 Jan 2027 · Decl. 30 Sep 2027)
+              (Q3 2026 EUR 82.32/t · Norway/Iceland join 1 Jan 2027 · Decl. 30 Sep 2027)
             </span>
           </label>
         ) : (
           <div className="flex flex-wrap items-center gap-3 text-xs font-bold">
             <label className="flex items-center gap-1.5">
-              <span>UK Steel (£/tCO2e):</span>
+              <span>UK Steel (GBP /tCO2e):</span>
               <input
                 type="number"
                 step="0.01"
@@ -586,7 +586,7 @@ export default function EuCbamProvenancePanel() {
               />
             </label>
             <label className="flex items-center gap-1.5">
-              <span>UK Aluminium (£/tCO2e):</span>
+              <span>UK Aluminium (GBP /tCO2e):</span>
               <input
                 type="number"
                 step="0.01"
@@ -728,7 +728,7 @@ export default function EuCbamProvenancePanel() {
           </label>
 
           <label className="text-xs font-bold">
-            <span>Direct SEE (tCO2e/t) · Value (£)</span>
+            <span>Direct SEE (tCO2e/t) · Value (GBP )</span>
             <div className="mt-1 flex gap-2">
               <input
                 type="number"

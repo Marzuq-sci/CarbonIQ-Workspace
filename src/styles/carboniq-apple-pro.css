@@ -459,3 +459,106 @@
   font-size: 0.84rem;
   cursor: pointer;
 }
+/* Hide skip-link visually until keyboard focus */
+.ciq-app-frame .ciq-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 12px;
+  z-index: 10000;
+  background: var(--apple-ink);
+  color: var(--apple-bg);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ciq-app-frame .ciq-skip-link:focus {
+  top: 12px;
+}
+
+/* Prevent duplicate / stacked bottom tabbars on desktop and space mobile tabs cleanly */
+@media (min-width: 769px) {
+  .ciq-app-frame .ciq-mobile-tabbar,
+  .ciq-app-frame .ciq-mobile-dock {
+    display: none !important;
+  }
+}
+
+.ciq-app-frame .ciq-mobile-tabbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 4px;
+  padding: 6px 8px;
+  background: var(--apple-chrome);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid var(--apple-border);
+}
+
+.ciq-app-frame .ciq-mobile-tab-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 10px;
+  border: none;
+  background: transparent;
+  color: var(--apple-ink-2);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ciq-app-frame .ciq-mobile-tab-btn[data-active="true"] {
+  color: var(--apple-accent);
+  font-weight: 600;
+}
+
+/* Fix jammed drawer toggle groups */
+.ciq-app-frame .ciq-side-role-toggle,
+.ciq-app-frame .ciq-side-theme-row {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(64px, 1fr)) !important;
+  gap: 6px !important;
+  margin-bottom: 10px !important;
+}
+
+.ciq-app-frame .ciq-mini-seg {
+  padding: 6px 8px !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--apple-border) !important;
+  background: var(--apple-surface-2) !important;
+  color: var(--apple-ink) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  text-align: center !important;
+}
+
+.ciq-app-frame .ciq-mini-seg[data-active="true"] {
+  background: var(--apple-ink) !important;
+  color: var(--apple-bg) !important;
+  border-color: var(--apple-ink) !important;
+  font-weight: 600 !important;
+}
+
+/* Give tables and station planner cells clean breathing room */
+.ciq-app-frame table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ciq-app-frame th,
+.ciq-app-frame td {
+  padding: 10px 14px !important;
+  text-align: left;
+  border-bottom: 1px solid var(--apple-border);
+  vertical-align: middle;
+}
+
+.ciq-app-frame th {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--apple-ink-2);
+}

@@ -76,7 +76,7 @@ export default function CarbonIQFluentCommandPalette({
     }
     if (kind === "sidebar") {
       const btn = Array.from(document.querySelectorAll<HTMLButtonElement>(".ciq-app-topbar button")).find(
-        (b) => /sidebar|menu|☰/i.test((b.textContent || "") + " " + (b.getAttribute("aria-label") || ""))
+        (b) => /sidebar|menu|â˜°/i.test((b.textContent || "") + " " + (b.getAttribute("aria-label") || ""))
       );
       if (btn) btn.click();
     }
@@ -165,9 +165,9 @@ export default function CarbonIQFluentCommandPalette({
         id: "ext-ecocycle",
         group: "Ecosystem & Research",
         title: "Launch EcoCycle Sister App",
-        subtitle: "eco-cycle-app-iota.vercel.app — AI waste scanner & roaming collectors",
+        subtitle: "eco-cycle-app-iota.vercel.app - AI waste scanner & roaming collectors",
         keywords: "ecocycle waste scanner plastic metal scrap sister app",
-        badge: "Live ↗",
+        badge: "Live â†—",
         action: () => openExternal("https://eco-cycle-app-iota.vercel.app/"),
       },
       {
@@ -176,7 +176,7 @@ export default function CarbonIQFluentCommandPalette({
         title: "EcoCycle AI Waste Scanner (/scan)",
         subtitle: "Direct jump to photo classification & preparation guidance",
         keywords: "scan camera classify plastic pet bottle scrap",
-        badge: "Live ↗",
+        badge: "Live â†—",
         action: () => openExternal("https://eco-cycle-app-iota.vercel.app/scan"),
       },
       {
@@ -185,7 +185,7 @@ export default function CarbonIQFluentCommandPalette({
         title: "AkoFresh Solar Cold Chain",
         subtitle: "Smallholder solar cold storage reducing food loss & landfill CH4",
         keywords: "akofresh cold chain solar food methane ghana",
-        badge: "Partner Ref ↗",
+        badge: "Partner Ref â†—",
         action: () => openExternal("https://www.akofresh.com/"),
       },
       {
@@ -194,7 +194,7 @@ export default function CarbonIQFluentCommandPalette({
         title: "Recycle Up! Ghana & Upcycling Directory",
         subtitle: "Youth circular recycling network & UpCycle Ghana references",
         keywords: "upcycle recycle up ghana plastics textiles",
-        badge: "Ref ↗",
+        badge: "Ref â†—",
         action: () => openExternal("https://recycleupghana.org/"),
       },
       {
@@ -203,7 +203,7 @@ export default function CarbonIQFluentCommandPalette({
         title: "CarbonIQ Explorer (Google Colab T4 GPU)",
         subtitle: "Run large-scale Monte Carlo, PyTorch VNA & QUBO scaling sweeps",
         keywords: "colab gpu python jupyter monte carlo vna benchmarks",
-        badge: "Research ↗",
+        badge: "Research â†—",
         action: () =>
           openExternal(
             "https://colab.research.google.com/github/Marzuq-sci/carboniq-ecocycle-benchmarks/blob/main/notebooks/CarbonIQ_Explorer.ipynb"
@@ -215,7 +215,7 @@ export default function CarbonIQFluentCommandPalette({
         title: "CarbonIQ-EcoCycle Benchmarks Repository",
         subtitle: "GitHub datasets, exact 25-seed GS energies & solver code",
         keywords: "github benchmarks repo qubo ground state csv",
-        badge: "GitHub ↗",
+        badge: "GitHub â†—",
         action: () => openExternal("https://github.com/Marzuq-sci/carboniq-ecocycle-benchmarks"),
       },
       {
@@ -345,7 +345,7 @@ export default function CarbonIQFluentCommandPalette({
       <div className="ciq-fl-palette-panel" onClick={(e) => e.stopPropagation()}>
         <div className="ciq-fl-palette-header">
           <span className="ciq-fl-palette-search-icon" aria-hidden="true">
-            ⌕
+            âŒ•
           </span>
           <input
             ref={inputRef}
@@ -394,7 +394,7 @@ export default function CarbonIQFluentCommandPalette({
                       {cmd.tabIcon ? (
                         <CarbonIQTabIcon id={cmd.tabIcon} size={17} />
                       ) : (
-                        "›"
+                        "â€º"
                       )}
                     </span>
                     <span className="ciq-fl-palette-copy">
@@ -412,10 +412,10 @@ export default function CarbonIQFluentCommandPalette({
 
         <div className="ciq-fl-palette-footer">
           <span>
-            <kbd className="ciq-fl-kbd">↑↓</kbd> Navigate
+            <kbd className="ciq-fl-kbd">â†‘â†“</kbd> Navigate
           </span>
           <span>
-            <kbd className="ciq-fl-kbd">↵</kbd> Open
+            <kbd className="ciq-fl-kbd">â†µ</kbd> Open
           </span>
           <span>
             <kbd className="ciq-fl-kbd">Esc</kbd> Close

@@ -53,7 +53,7 @@ export default function CarbonIQQuboSitingPanel() {
     >
       <div className="ciq-grand-between">
         <div>
-          <span className="ciq-grand-kicker">Q-Energic Microgrid Adaptation | ACM GECCO 2026 (10.1145/3795101.3814703)</span>
+          <span className="ciq-grand-kicker">Station & Feeder Capacity Planner</span>
           <h2 id="ciq-siting-heading" className="ciq-grand-title">
             Strategic Public EV Station &amp; Swap Hub Siting QUBO (Greater Accra)
           </h2>
@@ -108,7 +108,7 @@ export default function CarbonIQQuboSitingPanel() {
           <span className="ciq-grand-small">Exact 2^8 Ground State |x*&gt;</span>
           <div className="ciq-grand-kpi">|{solution.bitstring}&gt;</div>
           <span className="ciq-grand-small">
-            H* = {solution.energy.toFixed(2)} ({solution.evaluatedStates} states)
+            Objective Score: {solution.energy.toFixed(2)} ({solution.evaluatedStates} candidates)
           </span>
         </div>
         <div className="ciq-grand-box">
@@ -150,7 +150,7 @@ export default function CarbonIQQuboSitingPanel() {
                   <td>{s.demandScore} / {s.equityScore}</td>
                   <td>
                     <span className={picked ? "ciq-grand-badge ciq-gb-ok" : "ciq-grand-badge ciq-gb-warn"}>
-                      {picked ? "BUILD (1)" : "Defer (0)"}
+                      {picked ? "Selected" : "Deferred"}
                     </span>
                   </td>
                 </tr>

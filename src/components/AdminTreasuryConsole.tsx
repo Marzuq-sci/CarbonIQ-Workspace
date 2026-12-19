@@ -190,7 +190,7 @@ export default function AdminTreasuryConsole({ onExitAdmin }: { onExitAdmin?: ()
       await navigator.clipboard.writeText(singleToken);
       setCopyStatus("Signed CIQ1 token copied to clipboard.");
     } catch {
-      setCopyStatus("Clipboard blocked — manually select and copy the token.");
+      setCopyStatus("Clipboard blocked - manually select and copy the token.");
     }
   };
 
@@ -341,12 +341,12 @@ export default function AdminTreasuryConsole({ onExitAdmin }: { onExitAdmin?: ()
           </p>
 
           <div style={{ marginBottom: 16 }}>
-            <label htmlFor="ciq-admin-key-file" style={labelStyle}>Option A — Select Local Private Key File (.jwk.json)</label>
+            <label htmlFor="ciq-admin-key-file" style={labelStyle}>Option A - Select Local Private Key File (.jwk.json)</label>
             <input id="ciq-admin-key-file" type="file" accept=".json,application/json" onChange={handleFileUpload} style={inputStyle} />
           </div>
 
           <div style={{ marginBottom: 14 }}>
-            <label htmlFor="ciq-admin-key-paste" style={labelStyle}>Option B — Paste Private JWK JSON (Cleared Immediately)</label>
+            <label htmlFor="ciq-admin-key-paste" style={labelStyle}>Option B - Paste Private JWK JSON (Cleared Immediately)</label>
             <textarea
               id="ciq-admin-key-paste"
               rows={4}

@@ -17,7 +17,7 @@ const GLOBE_PRESETS: CorridorPreset[] = [
   {
     id: "accra",
     label: "Greater Accra (GAMA)",
-    coords: "5.6037°N, 0.1870°W",
+    coords: "5.6037Â°N, 0.1870Â°W",
     lat: 5.6037,
     lon: -0.187,
     context: "Green Fleet · PM2.5 Calibration · BSF Loops",
@@ -25,8 +25,8 @@ const GLOBE_PRESETS: CorridorPreset[] = [
   },
   {
     id: "tema-rail",
-    label: "Tema–Accra Rail",
-    coords: "5.6698°N, 0.0166°W",
+    label: "Temaâ€“Accra Rail",
+    coords: "5.6698Â°N, 0.0166Â°W",
     lat: 5.6698,
     lon: -0.0166,
     context: "Commuter Rail & Port Export Corridor",
@@ -35,7 +35,7 @@ const GLOBE_PRESETS: CorridorPreset[] = [
   {
     id: "rotterdam",
     label: "EU CBAM (Rotterdam)",
-    coords: "51.9244°N, 4.4777°E",
+    coords: "51.9244Â°N, 4.4777Â°E",
     lat: 51.9244,
     lon: 4.4777,
     context: "EU Regulation 2023/956 Metals Entry Port",
@@ -44,7 +44,7 @@ const GLOBE_PRESETS: CorridorPreset[] = [
   {
     id: "london",
     label: "London TfL / UK",
-    coords: "51.5072°N, 0.1276°W",
+    coords: "51.5072Â°N, 0.1276Â°W",
     lat: 51.5072,
     lon: -0.1276,
     context: "Oyster NFC Benchmark & UK CBAM",
@@ -53,10 +53,10 @@ const GLOBE_PRESETS: CorridorPreset[] = [
   {
     id: "global",
     label: "Global WGS84",
-    coords: "0.0000°N, 0.0000°E",
+    coords: "0.0000Â°N, 0.0000Â°E",
     lat: 0,
     lon: 0,
-    context: "Planetary Z0–Z22 Multi-Corridor View",
+    context: "Planetary Z0â€“Z22 Multi-Corridor View",
     matchKeyword: "global",
   },
 ];
@@ -160,7 +160,7 @@ export default function CarbonIQGlobeFluentHud({
             className="ciq-globe-hud-chip"
             title="Open 4-Model Weather for active corridor"
           >
-            Weather →
+            Weather â†’
           </button>
 
           <button
@@ -170,7 +170,7 @@ export default function CarbonIQGlobeFluentHud({
             className="ciq-globe-hud-chip ciq-globe-zen-btn"
             title="Toggle Immersive Fullscreen / Zen Globe (Esc to exit)"
           >
-            {zenMode ? "Exit Zen ⤢" : "Full Globe ⤢"}
+            {zenMode ? "Exit Zen â¤¢" : "Full Globe â¤¢"}
           </button>
         </div>
       </div>

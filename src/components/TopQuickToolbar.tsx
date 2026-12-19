@@ -10,7 +10,7 @@ export default function TopQuickToolbar() {
   return (
     <div className="ciq-toolbar" role="region" aria-label="CarbonIQ Quick Controls">
       <div className="ciq-toolbar-brand">
-        <span className="ciq-badge-locked">★ CarbonIQ EU–Ghana Suite</span>
+        <span className="ciq-badge-locked">â˜… CarbonIQ EUâ€“Ghana Suite</span>
         <span className="ciq-note">Zero-Custody · Offline Ready</span>
       </div>
       <div className="ciq-toolbar-actions">

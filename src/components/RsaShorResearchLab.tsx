@@ -186,11 +186,11 @@ function simulateShorOrderFinding(n: number, aInput: number, ePublic: number) {
   let factors: [number, number] | null = null;
   let statusMessage = "";
   if (activeR % 2 !== 0) {
-    statusMessage = `Period r = ${activeR} is odd — in Shor's algorithm, pick a different coprime base a to obtain an even period.`;
+    statusMessage = `Period r = ${activeR} is odd - in Shor's algorithm, pick a different coprime base a to obtain an even period.`;
   } else {
     const halfPow = powMod(a, activeR / 2, n);
     if (halfPow === n - 1 || halfPow === 1) {
-      statusMessage = `Period r = ${activeR} gave trivial square root a^(r/2) = ${halfPow} (mod ${n}) — try another base a.`;
+      statusMessage = `Period r = ${activeR} gave trivial square root a^(r/2) = ${halfPow} (mod ${n}) - try another base a.`;
     } else {
       const f1 = gcd(halfPow - 1, n);
       const f2 = gcd(halfPow + 1, n);
@@ -548,14 +548,14 @@ export default function RsaShorResearchLab() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <span className="ciq-eu-pill">
-              ★ Cryptography &amp; Quantum Lab · Shor&apos;s Algorithm + Classical Attacks
+              â˜… Cryptography &amp; Quantum Lab · Shor&apos;s Algorithm + Classical Attacks
             </span>
             <h2 className="mt-2 text-xl font-bold tracking-tight text-white">
               RSA Factoring &amp; Shor&apos;s Period-Finding Sandbox
             </h2>
             <p className="mt-1 max-w-2xl text-xs leading-relaxed text-[#DCE7FA]">
               Explore how Shor&apos;s quantum period-finding and classical cryptanalysis break weak
-              or toy RSA moduli—and why CarbonIQ pairs RSA-2048 OAEP with NIST FIPS 203 ML-KEM-768
+              or toy RSA moduli-and why CarbonIQ pairs RSA-2048 OAEP with NIST FIPS 203 ML-KEM-768
               lattices against Harvest-Now-Decrypt-Later threats.
             </p>
           </div>
@@ -737,7 +737,7 @@ export default function RsaShorResearchLab() {
               <div className="ciq-tile" style={{ padding: "0.75rem" }}>
                 <div className="ciq-note" style={{ fontSize: "0.72rem" }}>Euler Totient phi(N)</div>
                 <div style={{ fontWeight: 800, fontSize: "1rem", marginTop: 4 }}>
-                  {shorResult.phi ?? "—"}
+                  {shorResult.phi ?? "-"}
                 </div>
               </div>
               <div className="ciq-tile" style={{ padding: "0.75rem" }}>
@@ -975,7 +975,7 @@ export default function RsaShorResearchLab() {
             <span>Download Standalone Python RSA/Shor Lab (.py)</span>
           </button>
           <button type="button" className="ciq-btn-outline" onClick={copyPython}>
-            <span>{copiedPy ? "Copied Python Lab Script ✓" : "Copy Python Lab Script"}</span>
+            <span>{copiedPy ? "Copied Python Lab Script âœ“" : "Copy Python Lab Script"}</span>
           </button>
         </div>
       
@@ -1000,7 +1000,7 @@ export default function RsaShorResearchLab() {
             </li>
             <li>
               <strong>Rail Disruptions vs. Crypto Integrity:</strong> App slowdowns, maintenance, or
-              temporary limits are channel/operational events—not cryptographic breaks—while
+              temporary limits are channel/operational events-not cryptographic breaks-while
               idempotent event keys and Dual-PQC (ML-KEM-768 + QCSD-3328 + HKDF-SHA-512 +
               AES-256-GCM) protect payloads.
             </li>

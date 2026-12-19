@@ -163,7 +163,7 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
               }}
               className="inline-flex rounded-full border px-3 py-0.5 text-[11px] font-bold"
             >
-              Climate Science Lab · WMO 2026 Baseline (+1.47 °C · 427 ppm CO2 · 339.1 ppb N2O)
+              Climate Science Lab · WMO 2026 Baseline (+1.47 Â°C · 427 ppm CO2 · 339.1 ppb N2O)
             </span>
             <h2 className="mt-2 text-lg font-extrabold">
               Global Warming Mitigation Physics, SLCP Forcing &amp; Sensor Calibration Workbench
@@ -277,7 +277,7 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
               </label>
 
               <label className="block font-bold">
-                <span>Climate Sensitivity (ECS): {ecsDegC.toFixed(1)} °C</span>
+                <span>Climate Sensitivity (ECS): {ecsDegC.toFixed(1)} Â°C</span>
                 <input
                   type="range"
                   min={2.0}
@@ -306,9 +306,9 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
               </div>
 
               <div style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-border, #d8e2ee)" }} className="rounded-lg border p-2.5">
-                <div className="text-[10px] opacity-75">Myhre ΔF (CO2)</div>
-                <div className="mt-0.5 text-sm font-extrabold">+{forcing.deltaFCo2.toFixed(2)} W/m²</div>
-                <div className="text-[10px] opacity-75">Eq: +{forcing.eqWarmingC.toFixed(2)} °C</div>
+                <div className="text-[10px] opacity-75">Myhre Î”F (CO2)</div>
+                <div className="mt-0.5 text-sm font-extrabold">+{forcing.deltaFCo2.toFixed(2)} W/mÂ²</div>
+                <div className="text-[10px] opacity-75">Eq: +{forcing.eqWarmingC.toFixed(2)} Â°C</div>
               </div>
             </div>
 
@@ -316,9 +316,9 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
               style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-border, #d8e2ee)" }}
               className="mt-2.5 rounded-lg border p-2.5 font-mono text-[10px] leading-relaxed opacity-90"
             >
-              <div>• Soot (Shortwave Absorber): CnHm + O2 → αCO2 + βCO + γC(BC) + H2O</div>
-              <div>• Ozone Smog Photolysis: NO2 + hν (λ &lt; 420 nm) → NO + O(³P); O(³P) + O2 + M → O3 + M</div>
-              <div>• Anaerobic Methanogenesis: C6H12O6 → 3CO2 + 3CH4 (GWP20 ≈ 82.5; diverted aerobically via BSF)</div>
+              <div>â€¢ Soot (Shortwave Absorber): CnHm + O2 â†’ Î±CO2 + Î²CO + Î³C(BC) + H2O</div>
+              <div>â€¢ Ozone Smog Photolysis: NO2 + hÎ½ (Î» &lt; 420 nm) â†’ NO + O(Â³P); O(Â³P) + O2 + M â†’ O3 + M</div>
+              <div>â€¢ Anaerobic Methanogenesis: C6H12O6 â†’ 3CO2 + 3CH4 (GWP20 â‰ˆ 82.5; diverted aerobically via BSF)</div>
             </div>
           </div>
 
@@ -332,13 +332,13 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
                 2. Coastal Aerosol Physics: Optical PM2.5 Hygroscopic Drift Calibration
               </div>
               <p style={{ color: "var(--ciq-muted, #475569)" }} className="mt-1 text-xs leading-relaxed">
-                In humid coastal cities (75%–90% RH), hygroscopic aerosol water uptake swells fine soot and biases
+                In humid coastal cities (75%â€“90% RH), hygroscopic aerosol water uptake swells fine soot and biases
                 low-cost laser counters (PMS5003) upward. Simulate co-location correction with BME280/SHT31 RH/T data:
               </p>
 
               <div className="mt-3 grid grid-cols-2 gap-2.5 text-xs" style={{ fontVariantNumeric: "tabular-nums" }}>
                 <label className="block font-bold">
-                  <span>Raw Optical PM2.5: {rawPm25} µg/m³</span>
+                  <span>Raw Optical PM2.5: {rawPm25} Âµg/mÂ³</span>
                   <input
                     type="range"
                     min={5}
@@ -364,7 +364,7 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
                 </label>
 
                 <label className="block font-bold">
-                  <span>Hygroscopic κ Parameter: {kappaRh.toFixed(2)}</span>
+                  <span>Hygroscopic Îº Parameter: {kappaRh.toFixed(2)}</span>
                   <input
                     type="range"
                     min={0.05}
@@ -377,7 +377,7 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
                 </label>
 
                 <label className="block font-bold">
-                  <span>Ambient Temperature: {tempC} °C</span>
+                  <span>Ambient Temperature: {tempC} Â°C</span>
                   <input
                     type="range"
                     min={10}
@@ -396,20 +396,20 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
                 <div style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-accent, #0f766e)" }} className="rounded-lg border p-2.5">
                   <div className="text-[10px] opacity-75">Calibrated PM2.5</div>
                   <div style={{ color: "var(--ciq-accent, #0f766e)" }} className="mt-0.5 text-sm font-extrabold">
-                    {cal.calibratedPm25.toFixed(1)} µg/m³
+                    {cal.calibratedPm25.toFixed(1)} Âµg/mÂ³
                   </div>
                   <div className="text-[10px] opacity-75">vs {rawPm25} raw</div>
                 </div>
 
                 <div style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-border, #d8e2ee)" }} className="rounded-lg border p-2.5">
                   <div className="text-[10px] opacity-75">Growth Factor f(RH)</div>
-                  <div className="mt-0.5 text-sm font-extrabold">{cal.growthFactor.toFixed(2)}×</div>
-                  <div className="text-[10px] opacity-75">Köhler swelling</div>
+                  <div className="mt-0.5 text-sm font-extrabold">{cal.growthFactor.toFixed(2)}Ã—</div>
+                  <div className="text-[10px] opacity-75">KÃ¶hler swelling</div>
                 </div>
 
                 <div style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-border, #d8e2ee)" }} className="rounded-lg border p-2.5">
                   <div className="text-[10px] opacity-75">Bias Removed</div>
-                  <div className="mt-0.5 text-sm font-extrabold">−{cal.biasPct.toFixed(1)}%</div>
+                  <div className="mt-0.5 text-sm font-extrabold">âˆ’{cal.biasPct.toFixed(1)}%</div>
                   <div className="text-[10px] opacity-75">{rhPct >= 75 ? "High RH Alert" : "Low Drift"}</div>
                 </div>
               </div>
@@ -418,8 +418,8 @@ print(f"Raw PM2.5={${rawPm25}} ug/m3 at RH={${rhPct}}% -> Calibrated={correct_pm
                 style={{ background: "var(--ciq-surface, #ffffff)", borderColor: "var(--ciq-border, #d8e2ee)" }}
                 className="mt-2.5 rounded-lg border p-2.5 font-mono text-[10px] leading-relaxed opacity-90"
               >
-                <div>f(RH) = 1 + κ · (RH/100) / (1 − RH/100) for RH ≥ 60% · Fit κ via 48–72h EPA / Physics Dept co-location.</div>
-                <div>Dynamic SLCP Edge Cost: W_ij = α·d_ij + β·ι_ij·(φ_BC·E_PM2.5 + φ_NOx·E_NOx)</div>
+                <div>f(RH) = 1 + Îº · (RH/100) / (1 âˆ’ RH/100) for RH â‰¥ 60% · Fit Îº via 48â€“72h EPA / Physics Dept co-location.</div>
+                <div>Dynamic SLCP Edge Cost: W_ij = Î±·d_ij + Î²·Î¹_ij·(Ï†_BC·E_PM2.5 + Ï†_NOx·E_NOx)</div>
               </div>
             </div>
           </div>
