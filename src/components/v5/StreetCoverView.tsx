@@ -80,7 +80,7 @@ export default function StreetCoverView({
               <StreetNavIcon size={14} className="h-3.5 w-3.5" />
               <span>Accra Ground Truth · Global Corridor Corridor</span>
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/35 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold text-emerald-400">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-500/35 bg-cyan-500/10 px-3 py-1 text-[11px] font-bold text-cyan-400">
               <ShieldCheckIcon size={14} className="h-3.5 w-3.5" />
               <span>Act 987 · Dual-PQC Verified</span>
             </span>
@@ -98,7 +98,7 @@ export default function StreetCoverView({
           {/* TELEMETRY METRICS STRIP (BoG-STYLE EXECUTIVE BAR) */}
           <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {[
-              ["Offline Readiness", "100% RAM", "text-emerald-400"],
+              ["Offline Readiness", "100% RAM", "text-cyan-400"],
               ["Custody Posture", "Zero PIN / OTP", "text-[#E8C55A]"],
               ["Crypto Boundary", "RSA-4096 + PQC", "text-blue-400"],
               ["Emergency Dial", "112 · 292", "text-rose-400"],
@@ -197,7 +197,7 @@ export default function StreetCoverView({
               onClick={onJumpDocs}
               className={`flex min-h-[58px] items-center gap-3 rounded-2xl border px-3.5 py-3 text-left transition ${tile}`}
             >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-400">
                 <BookDocsIcon size={16} className="h-4 w-4" />
               </span>
               <div className="min-w-0">
@@ -220,7 +220,7 @@ export default function StreetCoverView({
             <WarningTriangleIcon size={15} className="h-3.5 w-3.5 text-amber-400" />
             <span>Regulatory Advisory · BoG / CSA Payment-Rail Containment</span>
           </span>
-          <span className="rounded-full border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-bold text-emerald-400">
+          <span className="rounded-full border border-cyan-500/40 bg-cyan-500/10 px-2.5 py-0.5 text-[10px] font-bold text-cyan-400">
             Zero PINs · Zero OTPs
           </span>
         </div>
@@ -293,7 +293,7 @@ export default function StreetCoverView({
               <label
                 key={item.id}
                 className={`flex cursor-pointer items-start gap-3 rounded-2xl border p-3.5 transition ${
-                  checked ? "border-emerald-500/60 bg-emerald-500/10" : tile
+                  checked ? "border-cyan-500/60 bg-cyan-500/10" : tile
                 }`}
               >
                 <input
@@ -307,7 +307,7 @@ export default function StreetCoverView({
                       return next;
                     });
                   }}
-                  className="mt-1 h-4 w-4 shrink-0 accent-emerald-500"
+                  className="mt-1 h-4 w-4 shrink-0 accent-amber-500"
                 />
                 <div>
                   <div className="text-xs font-extrabold sm:text-sm">

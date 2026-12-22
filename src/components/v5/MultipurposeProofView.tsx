@@ -146,7 +146,7 @@ export default function MultipurposeProofView({
                 <ShieldCheckIcon size={14} className="h-3.5 w-3.5" />
                 <span>Main Theorem (Orthogonal Closure)</span>
               </span>
-              <span className="font-mono text-[11px] font-bold text-emerald-400">
+              <span className="font-mono text-[11px] font-bold text-cyan-400">
                 M = D1 (+) D2 (+) D3 (+) D4 (+) D5
               </span>
             </div>
@@ -184,7 +184,7 @@ export default function MultipurposeProofView({
           <div className={`rounded-2xl border p-4 space-y-3 ${card}`}>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="font-mono text-xs font-black text-blue-400">{lemma.implication}</span>
-              <span className="rounded-full border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[10px] font-bold text-emerald-400">
+              <span className="rounded-full border border-cyan-500/40 bg-cyan-500/10 px-2.5 py-0.5 font-mono text-[10px] font-bold text-cyan-400">
                 {lemma.metric}
               </span>
             </div>
